@@ -6,6 +6,10 @@
 
 This independent community project investigates the Archer GE550 (US) hardware revision 1.0. The first milestone is a single Ethernet link on Qualcomm IPQ9574. The working hypothesis connects the 5 GbE WAN jack to PPE port 6 through PCS2 and an RTL8251B at MDIO address 3. Other devices on that bus may still respond at the same address. No packet transfer has been demonstrated.
 
+## Stock interface and firmware comparison
+
+The [offline report](outputs/ge550-minimal/api-firmware-2026-12-14.md) compares [211 reference strings](outputs/ge550-minimal/api-diff.tsv) with 20 archived JS modules. There are 57 matches and 16 sample-only strings. The incomplete sample cannot establish endpoint removals. [Three US releases](evidence/us-firmware-UNTESTED.tsv) were fingerprinted. TP-Link documents a downgrade restriction for 1.1.2 and 1.3.0. A third-party SSH observation on 1.1.2 does not establish console access on 1.3.0. Recovery behavior and the live memory and PHY configuration remain open.
+
 ## What the evidence supports
 
 | Area | Evidence | Open question |
