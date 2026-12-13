@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR BSD-3-Clause)
+/* UNTESTED — offline research only. Do not deploy. */
+/*
+ * RESEARCH SCAFFOLD ONLY — NOT A BOOTABLE DEVICE TREE.
+ * No board peripherals, storage, Ethernet, partitions, memory ranges,
+ * calibration data or boot arguments have been enabled.
+ * Derived model/SoC identity: TP-Link GE550 V1 GPL product DTS.
+ * This file has NOT been compiled or tested on hardware.
+ */
+/dts-v1/;
+#include "ipq9574.dtsi"
+
+/ {
+	model = "TP-Link Archer GE550 v1 (research draft)";
+	/* Proposed board compatible: new identifier, not an observed stock ID. */
+	compatible = "tplink,archer-ge550-v1", "qcom,ipq9574";
+};
+
+/* TODO: independently confirm memory map and inherited reservations. */
+/* TODO: map stock dp1..dp6 to upstream PPE, PCS, MDIO and physical jacks. */
+/* TODO: identify QCA8084 addressing and RTL8251B mode/reset wiring. */
+/* TODO: document UART, power rails, pinctrl and bootloader DT fixups. */
+/* TODO: do not enable NAND, Wi-Fi, PCIe, calibration, LEDs or GPIOs here. */
