@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR BSD-3-Clause)
+/* UNTESTED — offline research only. Do not deploy. */
+/* Offline fixture, untested. QSDK ipq9574.dtsi 3634-3641.
+ * Range is a source constraint, not a measured or recommended voltage. */
+&rpm_requests {
+	regulators {
+		compatible = "qcom,rpm-mp5496-regulators";
+
+		ipq9574_s1: s1 {
+			regulator-min-microvolt = <587500>;
+			regulator-max-microvolt = <1075000>;
+			regulator-always-on;
+		};
+	};
+};

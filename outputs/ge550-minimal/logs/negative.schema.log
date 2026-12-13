@@ -1,0 +1,8 @@
+negative.INVALID.UNTESTED.dtb: ethernet@3a000000 (qcom,ipq9574-ppe): $nodename:0: 'ethernet@3a000000' does not match '^(ethernet-)?switch(@.*)?$'
+	from schema $id: http://devicetree.org/schemas/net/qcom,ipq9574-ppe.yaml
+negative.INVALID.UNTESTED.dtb: ethernet@3a000000 (qcom,ipq9574-ppe): ethernet-dma: 'reset-names' does not match any of the regexes: '^pinctrl-[0-9]+$'
+	from schema $id: http://devicetree.org/schemas/net/qcom,ipq9574-ppe.yaml
+negative.INVALID.UNTESTED.dtb: ethernet@3a000000 (qcom,ipq9574-ppe): ethernet-ports:ethernet-port@6: 'reset-names' is a required property
+	from schema $id: http://devicetree.org/schemas/net/qcom,ipq9574-ppe.yaml
+negative.INVALID.UNTESTED.dtb: ethernet@3a000000 (qcom,ipq9574-ppe): Unevaluated properties are not allowed ('#address-cells', '#size-cells', 'ranges' were unexpected)
+	from schema $id: http://devicetree.org/schemas/net/qcom,ipq9574-ppe.yaml

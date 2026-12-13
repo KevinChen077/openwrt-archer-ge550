@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR BSD-3-Clause)
+/* UNTESTED — offline research only. Do not deploy. */
+/* Not a board image. Only resolve the unbound CPU supply for inspection. */
+#include "../ge550-openwrt-prep/ipq9574-archer-ge550-v1.DRAFT.dts"
+#include "s1-study.dtsi"

@@ -1,0 +1,171 @@
+path	cpp_status	ancestor_filter	blocked_at
+/	-	available	
+/clocks	-	available	
+/clocks/ref-48mhz-clk	-	available	
+/clocks/sleep-clk	-	available	
+/clocks/xo-board-clk	-	available	
+/clocks/xo-clk	-	available	
+/cpus	-	available	
+/cpus/cpu@0	-	available	
+/cpus/cpu@1	-	available	
+/cpus/cpu@2	-	available	
+/cpus/cpu@3	-	available	
+/cpus/l2-cache	-	available	
+/firmware	-	available	
+/firmware/scm	-	available	
+/memory@40000000	-	available	
+/opp-table-cpu	-	available	
+/opp-table-cpu/opp-1104000000	-	available	
+/opp-table-cpu/opp-1200000000	-	available	
+/opp-table-cpu/opp-1416000000	-	available	
+/opp-table-cpu/opp-1488000000	-	available	
+/opp-table-cpu/opp-1800000000	-	available	
+/opp-table-cpu/opp-2208000000	-	available	
+/opp-table-cpu/opp-936000000	-	available	
+/pmu	-	available	
+/psci	-	available	
+/remoteproc	-	available	
+/remoteproc/glink-edge	-	available	
+/remoteproc/glink-edge/rpm-requests	-	available	
+/reserved-memory	-	available	
+/reserved-memory/bootloader@4a100000	-	available	
+/reserved-memory/sbl@4a500000	-	available	
+/reserved-memory/smem@4aa00000	-	available	
+/reserved-memory/tz@4a600000	-	available	
+/reserved-memory/wcss@4ab00000	disabled	blocked	/reserved-memory/wcss@4ab00000
+/smp2p-wcss	-	available	
+/smp2p-wcss/master-kernel	-	available	
+/smp2p-wcss/slave-kernel	-	available	
+/soc@0	-	available	
+/soc@0/clock-controller@1800000	-	available	
+/soc@0/clock-controller@39b00000	-	available	
+/soc@0/clock-controller@9b000	-	available	
+/soc@0/clock@b116000	-	available	
+/soc@0/crypto@73a000	disabled	blocked	/soc@0/crypto@73a000
+/soc@0/dma-controller@704000	disabled	blocked	/soc@0/dma-controller@704000
+/soc@0/dma-controller@7884000	-	available	
+/soc@0/dma-controller@7984000	disabled	blocked	/soc@0/dma-controller@7984000
+/soc@0/efuse@a4000	-	available	
+/soc@0/efuse@a4000/cpu-speed-bin@15	-	available	
+/soc@0/ethernet-pcs@7a00000	-	available	
+/soc@0/ethernet-pcs@7a00000/pcs-mii@0	-	available	
+/soc@0/ethernet-pcs@7a00000/pcs-mii@1	-	available	
+/soc@0/ethernet-pcs@7a00000/pcs-mii@2	-	available	
+/soc@0/ethernet-pcs@7a00000/pcs-mii@3	-	available	
+/soc@0/ethernet-pcs@7a20000	-	available	
+/soc@0/ethernet-pcs@7a20000/pcs-mii@0	-	available	
+/soc@0/ethernet-uniphy@7a10000	-	available	
+/soc@0/ethernet-uniphy@7a10000/uniphy-ch@0	-	available	
+/soc@0/ethernet@3a000000	-	available	
+/soc@0/ethernet@3a000000/ethernet-dma	-	available	
+/soc@0/hwlock@1905000	-	available	
+/soc@0/i2c@78b6000	disabled	blocked	/soc@0/i2c@78b6000
+/soc@0/i2c@78b7000	disabled	blocked	/soc@0/i2c@78b7000
+/soc@0/i2c@78b8000	disabled	blocked	/soc@0/i2c@78b8000
+/soc@0/i2c@78b9000	disabled	blocked	/soc@0/i2c@78b9000
+/soc@0/interrupt-controller@b000000	-	available	
+/soc@0/interrupt-controller@b000000/v2m@0	-	available	
+/soc@0/interrupt-controller@b000000/v2m@1000	-	available	
+/soc@0/interrupt-controller@b000000/v2m@2000	-	available	
+/soc@0/mailbox@b111000	-	available	
+/soc@0/mdio@90000	disabled	blocked	/soc@0/mdio@90000
+/soc@0/mmc@7804000	disabled	blocked	/soc@0/mmc@7804000
+/soc@0/pcie@10000000	disabled	blocked	/soc@0/pcie@10000000
+/soc@0/pcie@18000000	disabled	blocked	/soc@0/pcie@18000000
+/soc@0/pcie@20000000	disabled	blocked	/soc@0/pcie@20000000
+/soc@0/pcie@28000000	disabled	blocked	/soc@0/pcie@28000000
+/soc@0/phy@84000	disabled	blocked	/soc@0/phy@84000
+/soc@0/phy@8c000	disabled	blocked	/soc@0/phy@8c000
+/soc@0/phy@f4000	disabled	blocked	/soc@0/phy@f4000
+/soc@0/phy@fc000	disabled	blocked	/soc@0/phy@fc000
+/soc@0/pinctrl@1000000	-	available	
+/soc@0/pinctrl@1000000/mdio-pins	-	available	
+/soc@0/pinctrl@1000000/mdio-pins/mdc-state	-	available	
+/soc@0/pinctrl@1000000/mdio-pins/mdio-state	-	available	
+/soc@0/pinctrl@1000000/uart2-state	-	available	
+/soc@0/pwm@1941010	disabled	blocked	/soc@0/pwm@1941010
+/soc@0/remoteproc@cd00000	disabled	blocked	/soc@0/remoteproc@cd00000
+/soc@0/remoteproc@cd00000/glink-edge	-	blocked	/soc@0/remoteproc@cd00000
+/soc@0/rng@e3000	-	available	
+/soc@0/serial@78af000	disabled	blocked	/soc@0/serial@78af000
+/soc@0/serial@78b0000	disabled	blocked	/soc@0/serial@78b0000
+/soc@0/serial@78b1000	disabled	blocked	/soc@0/serial@78b1000
+/soc@0/serial@78b2000	disabled	blocked	/soc@0/serial@78b2000
+/soc@0/serial@78b3000	disabled	blocked	/soc@0/serial@78b3000
+/soc@0/serial@78b4000	disabled	blocked	/soc@0/serial@78b4000
+/soc@0/spi@78b5000	disabled	blocked	/soc@0/spi@78b5000
+/soc@0/spi@78b6000	disabled	blocked	/soc@0/spi@78b6000
+/soc@0/spi@78b7000	disabled	blocked	/soc@0/spi@78b7000
+/soc@0/spi@78b8000	disabled	blocked	/soc@0/spi@78b8000
+/soc@0/spi@78b9000	disabled	blocked	/soc@0/spi@78b9000
+/soc@0/spi@79b0000	disabled	blocked	/soc@0/spi@79b0000
+/soc@0/sram@60000	-	available	
+/soc@0/syscon@1937000	-	available	
+/soc@0/thermal-sensor@4a9000	-	available	
+/soc@0/timer@b120000	-	available	
+/soc@0/timer@b120000/frame@b120000	-	available	
+/soc@0/timer@b120000/frame@b123000	disabled	blocked	/soc@0/timer@b120000/frame@b123000
+/soc@0/timer@b120000/frame@b124000	disabled	blocked	/soc@0/timer@b120000/frame@b124000
+/soc@0/timer@b120000/frame@b125000	disabled	blocked	/soc@0/timer@b120000/frame@b125000
+/soc@0/timer@b120000/frame@b126000	disabled	blocked	/soc@0/timer@b120000/frame@b126000
+/soc@0/timer@b120000/frame@b127000	disabled	blocked	/soc@0/timer@b120000/frame@b127000
+/soc@0/timer@b120000/frame@b128000	disabled	blocked	/soc@0/timer@b120000/frame@b128000
+/soc@0/usb-phy@7b000	disabled	blocked	/soc@0/usb-phy@7b000
+/soc@0/usb-phy@7d000	disabled	blocked	/soc@0/usb-phy@7d000
+/soc@0/usb@8af8800	disabled	blocked	/soc@0/usb@8af8800
+/soc@0/usb@8af8800/usb@8a00000	-	blocked	/soc@0/usb@8af8800
+/soc@0/watchdog@b017000	-	available	
+/soc@0/wifi@c000000	disabled	blocked	/soc@0/wifi@c000000
+/thermal-zones	-	available	
+/thermal-zones/cpu0-thermal	-	available	
+/thermal-zones/cpu0-thermal/cooling-maps	-	available	
+/thermal-zones/cpu0-thermal/cooling-maps/map0	-	available	
+/thermal-zones/cpu0-thermal/trips	-	available	
+/thermal-zones/cpu0-thermal/trips/cpu-critical	-	available	
+/thermal-zones/cpu0-thermal/trips/cpu-passive	-	available	
+/thermal-zones/cpu1-thermal	-	available	
+/thermal-zones/cpu1-thermal/cooling-maps	-	available	
+/thermal-zones/cpu1-thermal/cooling-maps/map0	-	available	
+/thermal-zones/cpu1-thermal/trips	-	available	
+/thermal-zones/cpu1-thermal/trips/cpu-critical	-	available	
+/thermal-zones/cpu1-thermal/trips/cpu-passive	-	available	
+/thermal-zones/cpu2-thermal	-	available	
+/thermal-zones/cpu2-thermal/cooling-maps	-	available	
+/thermal-zones/cpu2-thermal/cooling-maps/map0	-	available	
+/thermal-zones/cpu2-thermal/trips	-	available	
+/thermal-zones/cpu2-thermal/trips/cpu-critical	-	available	
+/thermal-zones/cpu2-thermal/trips/cpu-passive	-	available	
+/thermal-zones/cpu3-thermal	-	available	
+/thermal-zones/cpu3-thermal/cooling-maps	-	available	
+/thermal-zones/cpu3-thermal/cooling-maps/map0	-	available	
+/thermal-zones/cpu3-thermal/trips	-	available	
+/thermal-zones/cpu3-thermal/trips/cpu-critical	-	available	
+/thermal-zones/cpu3-thermal/trips/cpu-passive	-	available	
+/thermal-zones/cpuss0-thermal	-	available	
+/thermal-zones/cpuss0-thermal/trips	-	available	
+/thermal-zones/cpuss0-thermal/trips/cpu-critical	-	available	
+/thermal-zones/cpuss1-thermal	-	available	
+/thermal-zones/cpuss1-thermal/trips	-	available	
+/thermal-zones/cpuss1-thermal/trips/cpu-critical	-	available	
+/thermal-zones/nss-top-thermal	-	available	
+/thermal-zones/nss-top-thermal/trips	-	available	
+/thermal-zones/nss-top-thermal/trips/nss-top-critical	-	available	
+/thermal-zones/top-glue-thermal	-	available	
+/thermal-zones/top-glue-thermal/trips	-	available	
+/thermal-zones/top-glue-thermal/trips/top_glue-critical	-	available	
+/thermal-zones/ubi-0-thermal	-	available	
+/thermal-zones/ubi-0-thermal/trips	-	available	
+/thermal-zones/ubi-0-thermal/trips/ubi_0-critical	-	available	
+/thermal-zones/ubi-1-thermal	-	available	
+/thermal-zones/ubi-1-thermal/trips	-	available	
+/thermal-zones/ubi-1-thermal/trips/ubi_1-critical	-	available	
+/thermal-zones/ubi-2-thermal	-	available	
+/thermal-zones/ubi-2-thermal/trips	-	available	
+/thermal-zones/ubi-2-thermal/trips/ubi_2-critical	-	available	
+/thermal-zones/ubi-3-thermal	-	available	
+/thermal-zones/ubi-3-thermal/trips	-	available	
+/thermal-zones/ubi-3-thermal/trips/ubi_3-critical	-	available	
+/thermal-zones/wcss-phyb-thermal	-	available	
+/thermal-zones/wcss-phyb-thermal/trips	-	available	
+/thermal-zones/wcss-phyb-thermal/trips/wcss_phyb-critical	-	available	
+/timer	-	available	

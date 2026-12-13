@@ -1,0 +1,528 @@
+overlay ../openwrt/target/linux/generic/files/Documentation/devicetree/bindings/mtd/partitions/openwrt,uimage.yaml
+overlay ../openwrt/target/linux/generic/files/Documentation/devicetree/bindings/net/realtek,rtl8367b.yaml
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/adm6996.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/adm6996.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/ar8216.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/ar8216.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/ar8327.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/ar8327.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/Kconfig
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/Makefile
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_common.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_mdio.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_mmap.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_phy_fixup.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_priv.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_regs.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_spi.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/b53/b53_srab.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/ip17xx.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/psb6970.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8306.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8366_smi.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8366_smi.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8366rb.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8366s.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8367.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8367.h
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/rtl8367b.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/swconfig.c
+overlay ../openwrt/target/linux/generic/files/drivers/net/phy/swconfig_leds.c
+overlay ../openwrt/target/linux/generic/files/include/dt-bindings/mtd/partitions/uimage.h
+../openwrt/target/linux/generic/backport-6.18/010-v6.19-nvmem-layouts-u-boot-env-add-optional-env-size-property.patch
+patching file Documentation/devicetree/bindings/nvmem/layouts/u-boot,env.yaml
+../openwrt/target/linux/generic/backport-6.18/060-v7.4-dt-bindings-wireless-ath12k-drop-qcom-ath12k-calibra.patch
+patching file Documentation/devicetree/bindings/net/wireless/qcom,ath12k-wsi.yaml
+../openwrt/target/linux/generic/backport-6.18/702-v7.0-net-phylink-fix-NULL-pointer-deref-in-phylink_major_.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/backport-6.18/703-01-v7.0-net-phylink-simplify-phylink_resolve-phylink_major_c.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/backport-6.18/703-02-v7.0-net-phylink-introduce-helpers-for-replaying-link-cal.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/backport-6.18/704-v7.3-net-phylink-treat-PSGMII-as-an-inband-capable-interface.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/backport-6.18/705-01-v7.0-net-phy-motorcomm-Support-YT8531S-PHY-in-YT6801-Ethernet.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/backport-6.18/710-01-v7.1-net-sfp-add-quirk-for-ZOERAX-SFP-2.5G-T.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/backport-6.18/711-v7.2-net-phy-sfp-detect-presence-via-I2C-when-no-MOD_DEF0-GPIO.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/backport-6.18/720-v7.2-net-phy-intel-xway-add-PHY-level-statistics-via-etht.patch
+patching file drivers/net/phy/intel-xway.c
+../openwrt/target/linux/generic/backport-6.18/730-10-v6.19-net-phy-mxl-gpy-add-support-for-MxL86211C.patch
+patching file drivers/net/phy/mxl-gpy.c
+../openwrt/target/linux/generic/backport-6.18/730-11-v7.0-net-phy-mxl-gpy-implement-SGMII-in-band-configuratio.patch
+patching file drivers/net/phy/mxl-gpy.c
+../openwrt/target/linux/generic/backport-6.18/737-01-v7.3-net-phylink-allow-PHYs-to-be-attached-in-802.3z-inba.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/backport-6.18/756-01-v7.3-net-sfp-allow-prefix-matching-in-quirk-lookup.patch
+patching file drivers/net/phy/sfp.c
+patching file drivers/net/phy/sfp.h
+../openwrt/target/linux/generic/backport-6.18/756-02-v7.3-net-sfp-add-quirks-for-OEM-XGSPONST2001-and-FS-XGS-SFP-ONT-MACI.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/backport-6.18/757-v7.5-net-sfp-add-quirk-for-OEM-SFP-ONU-XGSPON.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/backport-6.18/761-v6.19-net-phy-mxl-gpy-add-support-for-mxl86252-and-mxl86282.patch
+patching file drivers/net/phy/mxl-gpy.c
+../openwrt/target/linux/generic/backport-6.18/784-06-v6.19-net-phy-realtek-Add-RTL8224-cable-testing-support.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/784-07-v6.19-net-phy-realtek-add-interrupt-support-for-RTL8221B.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-01-dt-bindings-phy-rename-transmit-amplitude.yaml-to-ph.patch
+patching file Documentation/devicetree/bindings/phy/transmit-amplitude.yaml
+patching file Documentation/devicetree/bindings/phy/phy-common-props.yaml
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-02-dt-bindings-phy-common-props-create-a-reusable-proto.patch
+patching file Documentation/devicetree/bindings/phy/phy-common-props.yaml
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-03-dt-bindings-phy-common-props-ensure-protocol-names-a.patch
+patching file Documentation/devicetree/bindings/phy/phy-common-props.yaml
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-04-dt-bindings-phy-common-props-RX-and-TX-lane-polarity.patch
+patching file Documentation/devicetree/bindings/phy/phy-common-props.yaml
+patching file include/dt-bindings/phy/phy.h
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-06-dt-bindings-net-airoha-en8811h-deprecate-airoha-pnsw.patch
+patching file Documentation/devicetree/bindings/net/airoha,en8811h.yaml
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-07-net-phy-air_en8811h-deprecate-airoha-pnswap-rx-and-a.patch
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/air_en8811h.c
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-08-dt-bindings-net-pcs-mediatek-sgmiisys-deprecate-medi.patch
+patching file Documentation/devicetree/bindings/net/pcs/mediatek,sgmiisys.yaml
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-09-net-pcs-pcs-mtk-lynxi-pass-SGMIISYS-OF-node-to-PCS.patch
+patching file drivers/net/pcs/pcs-mtk-lynxi.c
+../openwrt/target/linux/generic/backport-6.18/785-v7.0-10-net-pcs-pcs-mtk-lynxi-deprecate-mediatek-pnswap.patch
+patching file drivers/net/pcs/Kconfig
+patching file drivers/net/pcs/pcs-mtk-lynxi.c
+../openwrt/target/linux/generic/backport-6.18/786-01-v7.4-net-phy-add-phy_detach_internal-helper.patch
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/backport-6.18/786-02-v7.4-net-phy-add-notify_phy_attach_detach-hooks-to-struct-mii_bus.patch
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/backport-6.18/786-v7.3-net-phy-air_en8811h-move-LED-GPIO-configuration-to-config_init.patch
+patching file drivers/net/phy/air_en8811h.c
+../openwrt/target/linux/generic/backport-6.18/787-v7.5-net-phy-realtek-return-MDIO-read-errors-from-hwmon.patch
+patching file drivers/net/phy/realtek/realtek_hwmon.c
+../openwrt/target/linux/generic/backport-6.18/788-v7.0-net-phy-realtek-fix-whitespace-in-struct-phy_driver-.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/789-v7.0-net-phy-realtek-implement-configuring-in-band-an.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/790-v7.0-net-phy-realtek-use-paged-access-for-MDIO_MMD_VEND2-.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/791-v7.0-net-phy-realtek-get-rid-of-magic-number-in-rtlgen_re.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/792-v7.0-net-phy-realtek-add-dummy-PHY-driver-for-RTL8127ATF.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/793-v7.0-net-phy-realtek-fix-in-band-capabilities-for-2.5G-PH.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/794-v7.0-net-phy-realtek-support-interrupt-also-for-C22-varia.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/795-v7.0-net-phy-realtek-simplify-C22-reg-access-via-MDIO_MMD.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/796-v7.0-net-phy-realtek-reunify-C22-and-C45-drivers.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/797-v7.0-net-phy-realtek-demystify-PHYSR-register-location.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/798-v7.0-net-phy-realtek-simplify-bogus-paged-operations.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/798-v7.1-net-phy-mxl-gpy-add-PHY-level-statistics-via-ethtool.patch
+patching file drivers/net/phy/mxl-gpy.c
+../openwrt/target/linux/generic/backport-6.18/799-v7.2-net-phy-realtek-Add-support-for-PHY-LEDs-on-RTL8221B.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/800-01-v7.3-net-phy-c45-add-genphy_c45_pma_soft_reset.patch
+patching file drivers/net/phy/phy-c45.c
+../openwrt/target/linux/generic/backport-6.18/800-02-v7.3-net-phy-c45-add-setup-and-read-master-slave-helpers.patch
+patching file drivers/net/phy/phy-c45.c
+../openwrt/target/linux/generic/backport-6.18/800-03-v7.3-net-phy-realtek-add-support-for-RTL8261C_CG.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/800-04-v7.3-net-phy-realtek-load-firmware-for-RTL8261C_CG.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/800-05-v7.3-net-phy-realtek-add-support-for-RTL8261D.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/800-06-v7.4-net-phy-realtek-add-support-for-RTL8261CE_CG.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/800-07-v7.5-net-phy-realtek-rename-the-0x001cc862-PHY-to-RTL8251BE.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/800-08-v7.5-net-phy-realtek-add-support-for-the-RTL8251B-5Gbps-PHY.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/backport-6.18/801-v7.4-net-phy-mxl-gpy-add-2.5G-for-MXL86211C.patch
+patching file drivers/net/phy/mxl-gpy.c
+../openwrt/target/linux/generic/backport-6.18/802-03-v7.4-net-phy-take-the-interrupt-back-from-the-bus-on-deta.patch
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/backport-6.18/802-04-v7.4-net-phy-restore-the-interrupt-when-the-generic-bind-.patch
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/backport-6.18/810-v6.19-media-dt-bindings-video-interfaces-add-sampling-mode-defines.patch
+patching file include/dt-bindings/media/video-interfaces.h
+../openwrt/target/linux/generic/backport-6.18/821-01-v7.0-dt-bindings-gpio-add-gpio-line-mux-controller.patch
+patching file Documentation/devicetree/bindings/gpio/gpio-line-mux.yaml
+../openwrt/target/linux/generic/backport-6.18/851-01-v7.3-dt-bindings-hwmon-add-adi-adt7470.patch
+patching file Documentation/devicetree/bindings/hwmon/adi,adt7470.yaml
+../openwrt/target/linux/generic/backport-6.18/967-28-v6.19-net-phy-motorcomm-Add-support-for-PHY-LEDs-on-YT8531.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/backport-6.18/967-31-v7.2-net-phy-motorcomm-move-mdio-lock-out-from-yt8531-set.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/backport-6.18/967-32-v7.2-net-motorcomm-phy-set-drive-strength-in-YT8531s-RGMI.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/backport-6.18/967-33-v7.2-net-phy-motorcomm-Add-YT8522-100M-RMII-PHY-support.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/backport-6.18/967-34-v7.3-net-phy-motorcomm-Enable-optional-clock-for-YT8531.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/backport-6.18/967-35-v7.3-net-phy-motorcomm-enable-the-reference-clock-for-YT8.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/pending-6.18/496-dt-bindings-add-bindings-for-mtd-concat-devices.patch
+patching file Documentation/devicetree/bindings/mtd/mtd-concat.txt
+../openwrt/target/linux/generic/pending-6.18/703-phy-add-detach-callback-to-struct-phy_driver.patch
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/pending-6.18/706-net-phy-populate-host_interfaces-when-attaching-PHY.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/707-net-pcs-pcs-mtk-lynxi-fix-bpi-r3-serdes-configuratio.patch
+patching file drivers/net/pcs/pcs-mtk-lynxi.c
+../openwrt/target/linux/generic/pending-6.18/714-01-dt-bindings-net-dsa-qca8k-add-mac-pwr-sel-voltage-flags.patch
+patching file Documentation/devicetree/bindings/net/dsa/qca8k.yaml
+../openwrt/target/linux/generic/pending-6.18/715-net-phy-aquantia-add-support-for-CUX3410.patch
+patching file drivers/net/phy/aquantia/aquantia_main.c
+../openwrt/target/linux/generic/pending-6.18/720-01-net-phy-realtek-use-genphy_soft_reset-for-2.5G-PHYs.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/720-03-net-phy-realtek-make-sure-paged-read-is-protected-by.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/720-04-net-phy-realtek-setup-aldps.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/720-05-net-phy-realtek-detect-early-version-of-RTL8221B.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/720-06-net-phy-realtek-mark-existing-MMDs-as-present.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/720-07-net-phy-realtek-disable-MDIO-broadcast.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/720-08-net-phy-realtek-rate-adapter-in-C22-mode.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/721-01-net-phy-realtek-apply-SerDes-lane-polarity-on-RTL8261.patch
+patching file drivers/net/phy/realtek/Kconfig
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/721-02-net-phy-realtek-add-LED-support-for-RTL8261C-D.patch
+patching file drivers/net/phy/realtek/realtek_main.c
+../openwrt/target/linux/generic/pending-6.18/737-01-net-phylink-keep-and-use-MAC-supported_interfaces-in.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/737-02-net-phylink-introduce-internal-phylink-PCS-handling.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/737-03-net-pcs-implement-Firmware-node-support-for-PCS-driv.patch
+patching file drivers/net/pcs/Kconfig
+patching file drivers/net/pcs/Makefile
+patching file drivers/net/pcs/pcs.c
+../openwrt/target/linux/generic/pending-6.18/737-04-net-phylink-save-phylink-instance-fwnode-on-phylink_.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/737-05-net-phylink-support-PCS-provider-release.patch
+patching file drivers/net/pcs/pcs.c
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/737-06-net-phylink-support-late-PCS-provider-attach.patch
+patching file drivers/net/pcs/pcs.c
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/737-07-net-phylink-add-.pcs_link_down-PCS-OP.patch
+patching file drivers/net/phy/phylink.c
+../openwrt/target/linux/generic/pending-6.18/737-08-dt-bindings-net-ethernet-controller-permit-to-define.patch
+patching file Documentation/devicetree/bindings/net/ethernet-controller.yaml
+../openwrt/target/linux/generic/pending-6.18/739-03-net-pcs-pcs-mtk-lynxi-add-platform-driver-for-MT7988.patch
+patching file drivers/net/pcs/pcs-mtk-lynxi.c
+../openwrt/target/linux/generic/pending-6.18/739-04-dt-bindings-net-pcs-add-bindings-for-MediaTek-USXGMI.patch
+patching file Documentation/devicetree/bindings/net/pcs/mediatek,usxgmii.yaml
+../openwrt/target/linux/generic/pending-6.18/739-05-net-pcs-add-driver-for-MediaTek-USXGMII-PCS.patch
+patching file drivers/net/pcs/Kconfig
+patching file drivers/net/pcs/Makefile
+patching file drivers/net/pcs/pcs-mtk-usxgmii.c
+../openwrt/target/linux/generic/pending-6.18/740-net-phy-motorcomm-Add-missing-include.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/pending-6.18/741-net-phy-broadcom-update-dependency-condition.patch
+patching file drivers/net/phy/Kconfig
+../openwrt/target/linux/generic/pending-6.18/742-net-phy-realtek-add-5G-and-10G-PHY-support.patch
+patching file drivers/net/phy/realtek/Makefile
+patching file drivers/net/phy/realtek/realtek.h
+patching file drivers/net/phy/realtek/realtek_main.c
+patching file drivers/net/phy/realtek/phy_patch.c
+patching file drivers/net/phy/realtek/phy_patch.h
+patching file drivers/net/phy/realtek/phy_patch_rtl826x.c
+patching file drivers/net/phy/realtek/phy_patch_rtl826x.h
+../openwrt/target/linux/generic/pending-6.18/743-net-phy-realtek-reset-RTL8261N-USXGMII-SerDes-on-lin.patch
+patching file drivers/net/phy/realtek/realtek.h
+patching file drivers/net/phy/realtek/realtek_main.c
+patching file drivers/net/phy/realtek/phy_patch_rtl826x.c
+patching file drivers/net/phy/realtek/phy_patch_rtl826x.h
+../openwrt/target/linux/generic/pending-6.18/744-net-phy-realtek-register-hwmon-thermal-zone.patch
+patching file drivers/net/phy/realtek/realtek_hwmon.c
+../openwrt/target/linux/generic/pending-6.18/750-net-sfp-add-quirk-for-QINIYEK-BJ-SFP-10G-T-copper-SF.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/pending-6.18/751-net-sfp-add-quirk-for-TP-LINK-SM410U.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/pending-6.18/752-net-sfp-add-LED-triggers-for-module-state-and-faults.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/pending-6.18/753-net-sfp-add-quirk-for-ZYXEL-PMG3000-D20B.patch
+patching file drivers/net/phy/sfp.c
+../openwrt/target/linux/generic/pending-6.18/801-01-net-phy-add-PHY_DETACH_NO_HW_RESET-PHY-flag.patch
+patching file drivers/net/phy/as21xxx.c
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/pending-6.18/801-02-net-phy-as21xxx-add-flag-PHY_DETACH_NO_HW_RESET.patch
+patching file drivers/net/phy/as21xxx.c
+../openwrt/target/linux/generic/pending-6.18/802-01-net-phy-as21xxx-handle-corner-case-with-link-and-aut.patch
+patching file drivers/net/phy/as21xxx.c
+../openwrt/target/linux/generic/pending-6.18/802-02-net-phy-as21xxx-fix-read_status-speed-handling.patch
+patching file drivers/net/phy/as21xxx.c
+../openwrt/target/linux/generic/pending-6.18/802-03-net-phy-as21xxx-force-C45-OPs-for-AUTONEG.patch
+patching file drivers/net/phy/as21xxx.c
+../openwrt/target/linux/generic/pending-6.18/804-net-phy-as21xxx-implement-read-workaround-for-C45-re.patch
+patching file drivers/net/phy/as21xxx.c
+../openwrt/target/linux/generic/pending-6.18/830-02-dt-bindings-remoteproc-qcom-document-hexagon-based-wcss-secure-pil.patch
+patching file Documentation/devicetree/bindings/remoteproc/qcom,wcss-sec-pil.yaml
+../openwrt/target/linux/generic/pending-6.18/830-05-dt-bindings-remoteproc-wcss-sec-describe-split-firmware.patch
+patching file Documentation/devicetree/bindings/remoteproc/qcom,wcss-sec-pil.yaml
+../openwrt/target/linux/generic/pending-6.18/880-01-dt-bindings-input-touchscreen-hynitron-cst816x-axes-.patch
+patching file Documentation/devicetree/bindings/input/touchscreen/hynitron,cst816x.yaml
+../openwrt/target/linux/generic/pending-6.18/896-03-net-phy-own-phydev-psec-via-PSE-notifier-and-remove-.patch
+patching file drivers/net/mdio/fwnode_mdio.c
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/pending-6.18/897-00-dt-bindings-net-pse-pd-add-poll-interval-ms.patch
+patching file Documentation/devicetree/bindings/net/pse-pd/pse-controller.yaml
+../openwrt/target/linux/generic/pending-6.18/897-04-dt-bindings-net-pse-pd-skyworks-si3474-add-interrupts.patch
+patching file Documentation/devicetree/bindings/net/pse-pd/skyworks,si3474.yaml
+../openwrt/target/linux/generic/pending-6.18/967-36-net-phy-Add-driver-for-Motorcomm-Quad-2.5GbE-phy.patch
+patching file drivers/net/phy/motorcomm.c
+patching file drivers/net/phy/phy-c45.c
+patching file drivers/net/phy/Kconfig
+../openwrt/target/linux/generic/pending-6.18/967-40-net-dsa-yt922x-add-selectable-four-byte-port-tag.patch
+patching file Documentation/devicetree/bindings/net/dsa/dsa-port.yaml
+../openwrt/target/linux/generic/hack-6.18/700-swconfig_switch_drivers.patch
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+../openwrt/target/linux/generic/hack-6.18/722-net-phy-aquantia-enable-AQR112-and-AQR412.patch
+patching file drivers/net/phy/aquantia/aquantia_main.c
+../openwrt/target/linux/generic/hack-6.18/723-net-phy-aquantia-fix-system-side-protocol-mi.patch
+patching file drivers/net/phy/aquantia/aquantia_main.c
+../openwrt/target/linux/generic/hack-6.18/725-net-phy-aquantia-add-PHY_IDs-for-AQR112-variants.patch
+patching file drivers/net/phy/aquantia/aquantia_main.c
+../openwrt/target/linux/generic/hack-6.18/726-net-phy-aquantia-provision-USXGMII-system-interface.patch
+patching file drivers/net/phy/aquantia/aquantia_main.c
+../openwrt/target/linux/generic/hack-6.18/755-net-phy-motorcomm-yt8821-bus-collision-workaround.patch
+patching file drivers/net/phy/motorcomm.c
+../openwrt/target/linux/generic/hack-6.18/761-dt-bindings-net-add-RTL8152-binding-documentation.patch
+patching file Documentation/devicetree/bindings/net/realtek,rtl8152.yaml
+../openwrt/target/linux/generic/hack-6.18/766-net-phy-mediatek-ge-add-LED-configuration-interface.patch
+patching file drivers/net/phy/mediatek/mtk-ge.c
+../openwrt/target/linux/generic/hack-6.18/790-net-phy-skip-MMD-30-for-RTL8221B-when-reading-C45-PH.patch
+patching file drivers/net/phy/phy_device.c
+../openwrt/target/linux/generic/hack-6.18/791-net-phy-ax88796b-build-the-Rust-driver-next-to-the-C.patch
+patching file drivers/net/phy/Kconfig
+patching file drivers/net/phy/Makefile
+../openwrt/target/linux/qualcommbe/patches-6.18/0100-arm64-dts-qcom-ipq9574-add-reset-to-SDHC.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0301-dt-bindings-net-Document-Qualcomm-QCA8084-PHY-packag.patch
+patching file Documentation/devicetree/bindings/net/qcom,qca8084.yaml
+patching file include/dt-bindings/net/qcom,qca808x.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0302-net-phy-qca808x-Add-QCA8084-ethernet-phy-support.patch
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0303-net-phy-qca808x-Add-config_init-function-for-QCA8084.patch
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0304-net-phy-qca808x-Add-link_change_notify-function-for-.patch
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0305-net-phy-qca808x-Add-register-access-support-routines.patch
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0306-net-phy-qca808x-Add-QCA8084-probe-function.patch
+patching file drivers/net/phy/qcom/Kconfig
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0307-net-phy-qca808x-Add-package-clocks-and-resets-for-QC.patch
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0308-net-phy-qca808x-Add-QCA8084-package-init-function.patch
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0309-net-phy-Add-phy_package_remove_once-helper.patch
+patching file drivers/net/phy/phy_package.c
+patching file drivers/net/phy/phylib.h
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0310-net-phy-qca808x-Add-QCA8084-SerDes-probe-and-remove-.patch
+patching file drivers/net/phy/qcom/Makefile
+patching file drivers/net/phy/qcom/qca8084_serdes.c
+patching file drivers/net/phy/qcom/qca8084_serdes.h
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0311-net-phy-qca808x-Add-QCA8084-SerDes-init-function.patch
+patching file drivers/net/phy/qcom/qca8084_serdes.c
+patching file drivers/net/phy/qcom/qca8084_serdes.h
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0312-net-phy-qca808x-Add-QCA8084-SerDes-speed-config.patch
+patching file drivers/net/phy/qcom/qca8084_serdes.c
+patching file drivers/net/phy/qcom/qca8084_serdes.h
+patching file drivers/net/phy/qcom/qca808x.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0313-dt-bindings-net-pcs-Add-Ethernet-PCS-for-Qualcomm-IP.patch
+patching file Documentation/devicetree/bindings/net/pcs/qcom,ipq9574-pcs.yaml
+patching file include/dt-bindings/net/qcom,ipq9574-pcs.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0314-net-pcs-Add-PCS-driver-for-Qualcomm-IPQ9574-SoC.patch
+patching file drivers/net/pcs/Kconfig
+patching file drivers/net/pcs/Makefile
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0315-net-pcs-qcom-ipq9574-Add-PCS-instantiation-and-phyli.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0316-net-pcs-qcom-ipq9574-Add-USXGMII-interface-mode-supp.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0317-net-pcs-Add-10GBASER-interface-mode-support-to-IPQ-U.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0318-net-pcs-Add-2500BASEX-interface-mode-support-to-IPQ-.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0319-net-pcs-Add-1000BASEX-interface-mode-support-to-IPQ-.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0320-net-pcs-Add-10G_QXGMII-interface-mode-support-to-IPQ.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0321-net-pcs-ipq-uniphy-control-MISC2-register-for-2.5G-s.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0322-net-pcs-ipq-uniphy-fix-USXGMII-link-up-failure.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0323-net-pcs-qcom-ipq9574-Update-IPQ9574-PCS-driver.patch
+patching file Documentation/devicetree/bindings/net/pcs/qcom,ipq9574-pcs.yaml
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0324-arm64-dts-qcom-ipq9574-add-PCS-uniphy-nodes.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0326-net-ethernet-qualcomm-Add-PPE-scheduler-config.patch
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_config.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_config.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0327-net-ethernet-qualcomm-Add-phylink-support-for-PPE-MA.patch
+patching file drivers/net/ethernet/qualcomm/Kconfig
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/ppe.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_regs.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0328-net-ethernet-qualcomm-Add-PPE-port-MAC-MIB-statistic.patch
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_regs.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0329-net-ethernet-qualcomm-Add-PPE-port-MAC-address-and-E.patch
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_regs.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0330-net-ethernet-qualcomm-Add-API-to-configure-PPE-port-.patch
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0331-net-ethernet-qualcomm-Add-EDMA-support-for-QCOM-IPQ9.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_regs.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0332-net-ethernet-qualcomm-Add-netdevice-support-for-QCOM.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0333-net-ethernet-qualcomm-Add-Rx-Ethernet-DMA-support.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0334-net-ethernet-qualcomm-Add-Tx-Ethernet-DMA-support.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_tx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_tx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_tx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_tx.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0335-net-ethernet-qualcomm-Add-miscellaneous-error-interr.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_debugfs.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_debugfs.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0336-net-ethernet-qualcomm-Add-ethtool-support-for-EDMA.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_ethtool.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0337-net-ethernet-qualcomm-Add-module-parameters-for-driv.patch
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_tx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_tx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_tx.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0338-net-ethernet-qualcomm-Add-sysctl-for-RPS-bitmap.patch
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0339-net-ethernet-qualcomm-Add-support-for-label-property.patch
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0340-net-ethernet-qualcomm-ppe-Fix-unmet-dependency-with-.patch
+patching file drivers/net/ethernet/qualcomm/Kconfig
+../openwrt/target/linux/qualcommbe/patches-6.18/0341-net-ethernet-qualcomm-ppe-select-correct-PCS-depende.patch
+patching file drivers/net/ethernet/qualcomm/Kconfig
+../openwrt/target/linux/qualcommbe/patches-6.18/0342-net-qualcomm-Update-IPQ9574-PPE-driver.patch
+patching file drivers/net/ethernet/qualcomm/ppe/Makefile
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_tx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_tx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_debugfs.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_ethtool.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.h
+patching file drivers/net/ethernet/qualcomm/ppe/edma_tx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_tx.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_api.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_api.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_config.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_config.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.c
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_port.h
+patching file drivers/net/ethernet/qualcomm/ppe/ppe_regs.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0343-arm64-dts-qcom-Add-IPQ9574-PPE-base-device-node.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0344-arm64-dts-qcom-Add-EDMA-node-for-IPQ9574.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0345-arm64-dts-qcom-Add-IPQ9574-MDIO-device-node.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0346-arm64-dts-qcom-ipq9574-Use-usb-phy-for-node-names.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0353-arm64-dts-qcom-ipq9574-add-NSSNOC-clock-to-nss-node.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0355-arm64-dts-qcom-ipq9574-add-NSSNOC-interconnects-to-n.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0356-arm64-dts-qcom-ipq9574-describe-remaining-uniphy-resets.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0357-net-pcs-qcom-ipq9574-complete-USXGMII-in-band-AN.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0358-net-pcs-qcom-ipq9574-enable-uniphy-25MHz-clock-output.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0359-net-pcs-qcom-ipq9574-pulse-uniphy-sys-reset.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0360-net-pcs-qcom-ipq9574-set-MISC2-phy-mode-for-USXGMII.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0361-net-pcs-qcom-ipq9574-align-USXGMII-bring-up-with-SSDK.patch
+patching file drivers/net/pcs/pcs-qcom-ipq9574.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0362-net-ethernet-qualcomm-ppe-fix-rx-dma-mapping-direction.patch
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_cfg_rx.c
+patching file drivers/net/ethernet/qualcomm/ppe/edma_rx.h
+../openwrt/target/linux/qualcommbe/patches-6.18/0368-net-ethernet-qualcomm-edma-spread-Rx-ring-interrupts-over-cores.patch
+patching file drivers/net/ethernet/qualcomm/ppe/edma.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0370-net-ethernet-qualcomm-edma-wake-the-Tx-queue-of-the-completed-ring.patch
+patching file drivers/net/ethernet/qualcomm/ppe/edma_tx.c
+../openwrt/target/linux/qualcommbe/patches-6.18/0400-dt-bindings-pwm-add-IPQ6018-binding.patch
+patching file Documentation/devicetree/bindings/pwm/qcom,ipq6018-pwm.yaml
+../openwrt/target/linux/qualcommbe/patches-6.18/0402-arm64-dts-qcom-ipq9574-add-pwm-node.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0407-arm64-dts-qcom-ipq9574-add-secure-WCSS-nodes.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0408-dt-bindings-net-ath11k-describe-IPQ9574.patch
+patching file Documentation/devicetree/bindings/net/wireless/qcom,ath11k.yaml
+../openwrt/target/linux/qualcommbe/patches-6.18/0409-arm64-dts-qcom-ipq9574-add-ath11k-node.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0410-arm64-dts-qcom-ipq9574-disable-crypto-by-default.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0411-arm64-dts-qcom-ipq9574-disable-wcss-reservation-by-default.patch
+patching file arch/arm64/boot/dts/qcom/ipq9574.dtsi
+../openwrt/target/linux/qualcommbe/patches-6.18/0440-dt-bindings-net-ath12k-describe-split-PHY.patch
+patching file Documentation/devicetree/bindings/net/wireless/qcom,ath12k-wsi.yaml

@@ -1,0 +1,19 @@
+baseline 172 Counter({'available': 128, 'blocked': 44}) local status Counter({'-': 130, 'disabled': 42})
+memory 0x0 0x40000000 0x0 0x0
+p6 176 Counter({'available': 129, 'blocked': 47}) local status Counter({'-': 132, 'disabled': 43, 'okay': 1})
+memory 0x0 0x40000000 0x0 0x0
+/reserved-memory/tzapp@49b00000 absent -> available
+/smp2p-wcss available -> blocked
+/smp2p-wcss/master-kernel available -> blocked
+/smp2p-wcss/slave-kernel available -> blocked
+/soc@0/dma-controller@7884000 available -> blocked
+/soc@0/ethernet@3a000000/ethernet-ports absent -> available
+/soc@0/ethernet@3a000000/ethernet-ports/ethernet-port@6 absent -> available
+/soc@0/mdio@90000 blocked -> available
+/soc@0/mdio@90000/ethernet-phy@3 absent -> available
+clocks (68, 69, 72)
+resets (34, 106, 107)
+PASS: one port, PHY and PCS links, NSSCC providers, zero RAM size, disabled peripherals
+dt-validate diagnostics 23 -> 19 new 0
+draft CPP only 170 Counter({'available': 126, 'blocked': 44}) all status fields cross-checked
+PASS: 6 addresses agree across dp / MDIO reg / ESS / merged U-Boot. Physical mapping not tested.

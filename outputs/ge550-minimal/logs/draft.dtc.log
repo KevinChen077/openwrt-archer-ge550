@@ -1,0 +1,9 @@
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:52.15-63.5: ERROR (phandle_references): /cpus/cpu@0: Reference to non-existent node or label "ipq9574_s1"
+
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:65.15-76.5: ERROR (phandle_references): /cpus/cpu@1: Reference to non-existent node or label "ipq9574_s1"
+
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:78.15-89.5: ERROR (phandle_references): /cpus/cpu@2: Reference to non-existent node or label "ipq9574_s1"
+
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:91.15-102.5: ERROR (phandle_references): /cpus/cpu@3: Reference to non-existent node or label "ipq9574_s1"
+
+ERROR: Input tree has errors, aborting (use -f to force output)

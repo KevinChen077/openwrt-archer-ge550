@@ -1,0 +1,74 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR BSD-3-Clause)
+/* UNTESTED — offline research only. Do not deploy. */
+/* Static binding fixture only. No hardware validation. Do not deploy.
+ * Stock C4 dp2 / PPE 6 and RTL8251B address 3, with IPQ9574 PCS2.
+ * Neither PHY power-on state nor post-fixup memory is established.
+ */
+/dts-v1/;
+#include "ipq9574.dtsi"
+#include "s1-study.dtsi"
+
+/ {
+	model = "TP-Link Archer GE550 v1 (offline P6 study)";
+	compatible = "tplink,archer-ge550-v1", "qcom,ipq9574";
+
+	reserved-memory {
+		/* Shared by both supplied QSDK memory profiles. */
+		tzapp@49b00000 {
+			reg = <0 0x49b00000 0 0x00600000>;
+			no-map;
+		};
+	};
+};
+
+/* QSDK 32 kHz sleep clock. The SoC derives 24 MHz from its 48 MHz reference.
+ * Do not infer the raw XO frequency or strap divisor from a sibling board. */
+&sleep_clk {
+	clock-frequency = <32000>;
+};
+
+&xo_board_clk {
+	clock-div = <2>;
+	clock-mult = <1>;
+};
+
+&wcss {
+	status = "disabled";
+};
+
+&blsp_dma {
+	status = "disabled";
+};
+
+&mdio {
+	status = "okay";
+
+	p6_phy: ethernet-phy@3 {
+		compatible = "ethernet-phy-ieee802.3-c45";
+		reg = <3>;
+	};
+};
+
+/* NSSCC consumes all three PCS clock providers. Only PCS2 has a port. */
+&qcom_ppe {
+	ethernet-ports {
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		ethernet-port@6 {
+			reg = <6>;
+			phy-mode = "usxgmii";
+			managed = "in-band-status";
+			phy-handle = <&p6_phy>;
+			pcs-handle = <&pcs2_ch0>;
+			clocks = <&nsscc NSS_CC_PORT6_MAC_CLK>,
+				 <&nsscc NSS_CC_PORT6_RX_CLK>,
+				 <&nsscc NSS_CC_PORT6_TX_CLK>;
+			clock-names = "mac", "rx", "tx";
+			resets = <&nsscc PORT6_MAC_ARES>,
+				 <&nsscc PORT6_RX_ARES>,
+				 <&nsscc PORT6_TX_ARES>;
+			reset-names = "mac", "rx", "tx";
+		};
+	};
+};

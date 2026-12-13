@@ -1,0 +1,10 @@
+5101aecb9198c8153f6915b5f5186333b8e5f01b7f19ae465f39c14dc3a0a54c  work/linux-6.18.67.tar.xz
+a6973b616864484e61efac8156ddbff3960ec966056095ba8819cdee19083fe4  work/GPL_Archer_GE550v1/Iplatform/build/product_configs/ge550v1/kernel-ipq9574-al02-c4-64bit.dts
+63fca3e76be52e477ea2fbadea8b6f366dec7eac2b373e288e83020ac0e60334  work/GPL_Archer_GE550v1/Iplatform/build/product_configs/ge550v1/uboot-ipq9574-al02-c4.dts
+c83ffaca101260fb4afa61324512497b04df086b0680ec6d2cdba5598d5aef46  work/GPL_Archer_GE550v1/Iplatform/build/product_configs/ge550v1/ipq_x64/openwrt-ipq9574-u-boot.elf
+dded568f6d5e18d6fe49c4f267d5d41ca3772ce762328715bca24b92d61071d6  work/dtstudy/baseline.UNTESTED.dtb
+7a40ce3fe97dfabc152b5e2507042858885232d66b52263d7ab12ff6efdd0b7f  work/dtstudy/negative.INVALID.UNTESTED.dtb
+00db1bb7d71130713f1b4cc3c709708895c0e902eb9f95c87f2054d3bb8bc1b8  work/dtstudy/p6.UNTESTED.dtb
+9f958e11c01a7b4a1745ebc13d089e5ae280884e9e750448269eb21a6789c963  work/dtstudy/vanilla.dtsi
+fefbae8781addc0e8c33224a2bdb511e94a1439bb1050322d20c70636bbac9bb  work/dtstudy/linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi
+1f8e4cda4f23eac34f83693efd035ea4714cf275d433f96515f88e3bffdebfdf  outputs/ge550-openwrt-prep/ipq9574-archer-ge550-v1.DRAFT.dts

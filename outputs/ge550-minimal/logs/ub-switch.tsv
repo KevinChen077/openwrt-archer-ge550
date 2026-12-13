@@ -1,0 +1,23 @@
+node	property	decimal_values
+ess-switch	switch_mac_mode0	21
+ess-switch	switch_mac_mode1	13
+ess-switch	switch_mac_mode2	13
+ess-switch	aquantia_gpio	36 57
+ess-switch	aquantia_gpio_cnt	2
+ess-switch	aquantia_port	4 5
+ess-switch	aquantia_port_cnt	2
+ess-switch	mdc_mdio_gpio	38 39
+ess-switch	qca808x_gpio	60
+ess-switch	qca808x_gpio_cnt	1
+port@0	phy_address	8
+port@0	phy_type	6
+port@1	phy_address	9
+port@1	phy_type	6
+port@2	phy_address	10
+port@2	phy_type	6
+port@3	phy_address	11
+port@3	phy_type	6
+port@4	phy_address	2
+port@4	phy_type	8
+port@5	phy_address	3
+port@5	phy_type	8

@@ -1,0 +1,93 @@
+ub/skeleton.dtsi:12.9-50: Warning (unit_address_vs_reg): /memory: node has a reg or ranges property, but no unit name
+ub/ipq9574-soc.dtsi:239.21-241.4: Warning (unit_address_vs_reg): /sdhci@7804000: node has a unit name, but no reg or ranges property
+ub/ipq9574-al02-c1.dts:171.11-174.6: Warning (unit_address_vs_reg): /ess-switch/port_phyinfo/port@0: node has a unit name, but no reg or ranges property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:54.11-57.6
+ub/ipq9574-al02-c1.dts:175.11-178.6: Warning (unit_address_vs_reg): /ess-switch/port_phyinfo/port@1: node has a unit name, but no reg or ranges property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:58.11-61.6
+ub/ipq9574-al02-c1.dts:179.11-182.6: Warning (unit_address_vs_reg): /ess-switch/port_phyinfo/port@2: node has a unit name, but no reg or ranges property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:62.11-65.6
+ub/ipq9574-al02-c1.dts:183.11-186.6: Warning (unit_address_vs_reg): /ess-switch/port_phyinfo/port@3: node has a unit name, but no reg or ranges property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:66.11-69.6
+ub/ipq9574-al02-c1.dts:187.11-190.6: Warning (unit_address_vs_reg): /ess-switch/port_phyinfo/port@4: node has a unit name, but no reg or ranges property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:70.11-73.6
+ub/ipq9574-al02-c1.dts:191.11-194.6: Warning (unit_address_vs_reg): /ess-switch/port_phyinfo/port@5: node has a unit name, but no reg or ranges property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:74.11-77.6
+ub/ipq9574-soc.dtsi:112.12-128.5: Warning (i2c_bus_reg): /i2c@78BA000/i2c_gpio: missing or empty reg property
+ub/ipq9574-soc.dtsi:137.12-153.5: Warning (i2c_bus_reg): /i2c@78B9000/i2c_gpio: missing or empty reg property
+ub/ipq9574-soc.dtsi:162.12-178.5: Warning (i2c_bus_reg): /i2c@78B8000/i2c_gpio: missing or empty reg property
+ub/ipq9574-soc.dtsi:187.12-203.5: Warning (i2c_bus_reg): /i2c@78B7000/i2c_gpio: missing or empty reg property
+ub/ipq9574-soc.dtsi:212.12-228.5: Warning (i2c_bus_reg): /i2c@78B6000/i2c_gpio: missing or empty reg property
+ub/ipq9574-soc.dtsi:87.6-104.4: Warning (spi_bus_bridge): /spi: incorrect #address-cells for SPI bus
+  also defined at ub/ipq9574-al02-c1.dts:50.6-79.4
+ub/ipq9574-soc.dtsi:87.6-104.4: Warning (spi_bus_bridge): /spi: incorrect #size-cells for SPI bus
+  also defined at ub/ipq9574-al02-c1.dts:50.6-79.4
+ub.merged.UNTESTED.dts: Warning (spi_bus_reg): Failed prerequisite 'spi_bus_bridge'
+ub/ipq9574-soc.dtsi:106.14-129.4: Warning (avoid_unnecessary_addr_size): /i2c@78BA000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+ub/ipq9574-soc.dtsi:131.14-154.4: Warning (avoid_unnecessary_addr_size): /i2c@78B9000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+ub/ipq9574-soc.dtsi:156.14-179.4: Warning (avoid_unnecessary_addr_size): /i2c@78B8000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+ub/ipq9574-soc.dtsi:181.14-204.4: Warning (avoid_unnecessary_addr_size): /i2c@78B7000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+ub/ipq9574-soc.dtsi:206.14-229.4: Warning (avoid_unnecessary_addr_size): /i2c@78B6000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+ub/ipq9574-soc.dtsi:231.32-237.4: Warning (avoid_unnecessary_addr_size): /nand-controller@79B0000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+  also defined at ub/ipq9574-al02-c1.dts:81.32-127.4
+ub/ipq9574-soc.dtsi:270.21-288.4: Warning (avoid_unnecessary_addr_size): /pci@10000000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+  also defined at ub/uboot-ipq9574-al02-c4.dts:25.21-38.4
+ub/ipq9574-soc.dtsi:290.21-308.4: Warning (avoid_unnecessary_addr_size): /pci@20000000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+  also defined at ub/ipq9574-al02-c1.dts:129.21-142.4
+ub/ipq9574-soc.dtsi:310.21-328.4: Warning (avoid_unnecessary_addr_size): /pci@18000000: unnecessary #address-cells/#size-cells without "ranges", "dma-ranges" or child "reg" property
+  also defined at ub/ipq9574-al02-c1.dts:144.21-157.4
+ub/ipq9574-soc.dtsi:31.5-17: Warning (gpios_property): /serial@78AF000/serial_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:31.5-17: Warning (gpios_property): /serial@78AF000/serial_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:39.5-17: Warning (gpios_property): /serial@78AF000/serial_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:39.5-17: Warning (gpios_property): /serial@78AF000/serial_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:59.5-17: Warning (gpios_property): /serial@78B2000/serial_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:59.5-17: Warning (gpios_property): /serial@78B2000/serial_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:67.5-17: Warning (gpios_property): /serial@78B2000/serial_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:67.5-17: Warning (gpios_property): /serial@78B2000/serial_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:34.5-17: Warning (gpios_property): /serial@78B1000/serial_gpio/blsp1_uart2_rx:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:34.5-17: Warning (gpios_property): /serial@78B1000/serial_gpio/blsp1_uart2_rx:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:41.5-17: Warning (gpios_property): /serial@78B1000/serial_gpio/blsp1_uart2_tx:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:41.5-17: Warning (gpios_property): /serial@78B1000/serial_gpio/blsp1_uart2_tx:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:53.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_clk:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:53.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_clk:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:60.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_mosi:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:60.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_mosi:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:67.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_miso:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:67.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_miso:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:73.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_cs:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:73.5-17: Warning (gpios_property): /spi/spi_gpio/blsp0_spi_cs:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:114.5-17: Warning (gpios_property): /i2c@78BA000/i2c_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:114.5-17: Warning (gpios_property): /i2c@78BA000/i2c_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:122.5-17: Warning (gpios_property): /i2c@78BA000/i2c_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:122.5-17: Warning (gpios_property): /i2c@78BA000/i2c_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:139.5-17: Warning (gpios_property): /i2c@78B9000/i2c_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:139.5-17: Warning (gpios_property): /i2c@78B9000/i2c_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:147.5-17: Warning (gpios_property): /i2c@78B9000/i2c_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:147.5-17: Warning (gpios_property): /i2c@78B9000/i2c_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:164.5-17: Warning (gpios_property): /i2c@78B8000/i2c_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:164.5-17: Warning (gpios_property): /i2c@78B8000/i2c_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:172.5-17: Warning (gpios_property): /i2c@78B8000/i2c_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:172.5-17: Warning (gpios_property): /i2c@78B8000/i2c_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:189.5-17: Warning (gpios_property): /i2c@78B7000/i2c_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:189.5-17: Warning (gpios_property): /i2c@78B7000/i2c_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:197.5-17: Warning (gpios_property): /i2c@78B7000/i2c_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:197.5-17: Warning (gpios_property): /i2c@78B7000/i2c_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:214.5-17: Warning (gpios_property): /i2c@78B6000/i2c_gpio/gpio1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:214.5-17: Warning (gpios_property): /i2c@78B6000/i2c_gpio/gpio1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-soc.dtsi:222.5-17: Warning (gpios_property): /i2c@78B6000/i2c_gpio/gpio2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-soc.dtsi:222.5-17: Warning (gpios_property): /i2c@78B6000/i2c_gpio/gpio2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:92.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_dat2:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:92.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_dat2:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:99.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_dat1:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:99.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_dat1:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:106.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_dat0:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:106.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_dat0:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:113.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_cs_n:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:113.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_cs_n:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:120.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_clk:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:120.5-16: Warning (gpios_property): /nand-controller@79B0000/nand_gpio/qspi_clk:gpio: Could not get phandle node for (cell 0)
+ub/uboot-ipq9574-al02-c4.dts:30.5-17: Warning (gpios_property): /pci@10000000/pci_gpio/pci_rst:gpio: cell 0 is not a phandle reference
+ub/uboot-ipq9574-al02-c4.dts:30.5-17: Warning (gpios_property): /pci@10000000/pci_gpio/pci_rst:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:134.5-17: Warning (gpios_property): /pci@20000000/pci_gpio/pci_rst:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:134.5-17: Warning (gpios_property): /pci@20000000/pci_gpio/pci_rst:gpio: Could not get phandle node for (cell 0)
+ub/ipq9574-al02-c1.dts:149.5-17: Warning (gpios_property): /pci@18000000/pci_gpio/pci_rst:gpio: cell 0 is not a phandle reference
+ub/ipq9574-al02-c1.dts:149.5-17: Warning (gpios_property): /pci@18000000/pci_gpio/pci_rst:gpio: Could not get phandle node for (cell 0)

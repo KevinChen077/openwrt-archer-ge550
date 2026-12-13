@@ -1,0 +1,177 @@
+path	baseline_status	baseline_effective	baseline_blocker	p6_status	p6_effective	p6_blocker	compatible	reg_cells_hex	phy_target	pcs_target	changed_properties
+/	-	available		-	available		tplink,archer-ge550-v1|qcom,ipq9574				model
+/clocks	-	available		-	available						
+/clocks/ref-48mhz-clk	-	available		-	available		fixed-factor-clock				
+/clocks/sleep-clk	-	available		-	available		fixed-clock				clock-frequency
+/clocks/xo-board-clk	-	available		-	available		fixed-factor-clock				clock-div,clock-mult
+/clocks/xo-clk	-	available		-	available		fixed-clock				
+/cpus	-	available		-	available						
+/cpus/cpu@0	-	available		-	available		arm,cortex-a73	0x0			phandle
+/cpus/cpu@1	-	available		-	available		arm,cortex-a73	0x1			phandle
+/cpus/cpu@2	-	available		-	available		arm,cortex-a73	0x2			phandle
+/cpus/cpu@3	-	available		-	available		arm,cortex-a73	0x3			phandle
+/cpus/l2-cache	-	available		-	available		cache				
+/firmware	-	available		-	available						
+/firmware/scm	-	available		-	available		qcom,scm-ipq9574|qcom,scm				
+/memory@40000000	-	available		-	available			0x0 0x40000000 0x0 0x0			
+/opp-table-cpu	-	available		-	available		operating-points-v2-kryo-cpu				
+/opp-table-cpu/opp-1104000000	-	available		-	available						
+/opp-table-cpu/opp-1200000000	-	available		-	available						
+/opp-table-cpu/opp-1416000000	-	available		-	available						
+/opp-table-cpu/opp-1488000000	-	available		-	available						
+/opp-table-cpu/opp-1800000000	-	available		-	available						
+/opp-table-cpu/opp-2208000000	-	available		-	available						
+/opp-table-cpu/opp-936000000	-	available		-	available						
+/pmu	-	available		-	available		arm,cortex-a73-pmu				
+/psci	-	available		-	available		arm,psci-1.0				
+/remoteproc	-	available		-	available		qcom,ipq9574-rpm-proc|qcom,rpm-proc				
+/remoteproc/glink-edge	-	available		-	available		qcom,glink-rpm				
+/remoteproc/glink-edge/rpm-requests	-	available		-	available		qcom,rpm-ipq9574|qcom,glink-smd-rpm				
+/remoteproc/glink-edge/rpm-requests/regulators	-	available		-	available		qcom,rpm-mp5496-regulators				
+/remoteproc/glink-edge/rpm-requests/regulators/s1	-	available		-	available						
+/reserved-memory	-	available		-	available						
+/reserved-memory/bootloader@4a100000	-	available		-	available			0x0 0x4a100000 0x0 0x400000			
+/reserved-memory/sbl@4a500000	-	available		-	available			0x0 0x4a500000 0x0 0x100000			
+/reserved-memory/smem@4aa00000	-	available		-	available		qcom,smem	0x0 0x4aa00000 0x0 0x100000			
+/reserved-memory/tz@4a600000	-	available		-	available			0x0 0x4a600000 0x0 0x400000			
+/reserved-memory/tzapp@49b00000	absent	absent		-	available			0x0 0x49b00000 0x0 0x600000			no-map,reg
+/reserved-memory/wcss@4ab00000	disabled	blocked	/reserved-memory/wcss@4ab00000	disabled	blocked	/reserved-memory/wcss@4ab00000		0x0 0x4ab00000 0x0 0x2b00000			
+/smp2p-wcss	-	available		disabled	blocked	/smp2p-wcss	qcom,smp2p				status
+/smp2p-wcss/master-kernel	-	available		-	blocked	/smp2p-wcss					
+/smp2p-wcss/slave-kernel	-	available		-	blocked	/smp2p-wcss					
+/soc@0	-	available		-	available		simple-bus				
+/soc@0/clock-controller@1800000	-	available		-	available		qcom,ipq9574-gcc	0x1800000 0x80000			
+/soc@0/clock-controller@39b00000	-	available		-	available		qcom,ipq9574-nsscc	0x39b00000 0x80000			
+/soc@0/clock-controller@9b000	-	available		-	available		qcom,ipq9574-cmn-pll	0x9b000 0x800			
+/soc@0/clock@b116000	-	available		-	available		qcom,ipq9574-a73pll	0xb116000 0x40			
+/soc@0/crypto@73a000	disabled	blocked	/soc@0/crypto@73a000	disabled	blocked	/soc@0/crypto@73a000	qcom,ipq9574-qce|qcom,ipq4019-qce|qcom,qce	0x73a000 0x6000			
+/soc@0/dma-controller@704000	disabled	blocked	/soc@0/dma-controller@704000	disabled	blocked	/soc@0/dma-controller@704000	qcom,bam-v1.7.4|qcom,bam-v1.7.0	0x704000 0x20000			
+/soc@0/dma-controller@7884000	-	available		disabled	blocked	/soc@0/dma-controller@7884000	qcom,bam-v1.7.0	0x7884000 0x2b000			status
+/soc@0/dma-controller@7984000	disabled	blocked	/soc@0/dma-controller@7984000	disabled	blocked	/soc@0/dma-controller@7984000	qcom,bam-v1.7.4|qcom,bam-v1.7.0	0x7984000 0x1c000			
+/soc@0/efuse@a4000	-	available		-	available		qcom,ipq9574-qfprom|qcom,qfprom	0xa4000 0x5a1			
+/soc@0/efuse@a4000/cpu-speed-bin@15	-	available		-	available			0x15 0x2			
+/soc@0/ethernet-pcs@7a00000	-	available		-	available		qcom,ipq9574-pcs	0x7a00000 0x10000			
+/soc@0/ethernet-pcs@7a00000/pcs-mii@0	-	available		-	available			0x0			
+/soc@0/ethernet-pcs@7a00000/pcs-mii@1	-	available		-	available			0x1			
+/soc@0/ethernet-pcs@7a00000/pcs-mii@2	-	available		-	available			0x2			
+/soc@0/ethernet-pcs@7a00000/pcs-mii@3	-	available		-	available			0x3			
+/soc@0/ethernet-pcs@7a20000	-	available		-	available		qcom,ipq9574-pcs	0x7a20000 0x10000			
+/soc@0/ethernet-pcs@7a20000/pcs-mii@0	-	available		-	available			0x0			phandle
+/soc@0/ethernet-uniphy@7a10000	-	available		-	available		qcom,ipq9574-pcs	0x7a10000 0x10000			
+/soc@0/ethernet-uniphy@7a10000/uniphy-ch@0	-	available		-	available			0x0			
+/soc@0/ethernet@3a000000	-	available		-	available		qcom,ipq9574-ppe	0x3a000000 0xbef800			
+/soc@0/ethernet@3a000000/ethernet-dma	-	available		-	available						
+/soc@0/ethernet@3a000000/ethernet-ports	absent	absent		-	available						#address-cells,#size-cells
+/soc@0/ethernet@3a000000/ethernet-ports/ethernet-port@6	absent	absent		-	available			0x6	/soc@0/mdio@90000/ethernet-phy@3	/soc@0/ethernet-pcs@7a20000/pcs-mii@0	clock-names,clocks,managed,pcs-handle,phy-handle,phy-mode,reg,reset-names,resets
+/soc@0/hwlock@1905000	-	available		-	available		qcom,tcsr-mutex	0x1905000 0x20000			
+/soc@0/i2c@78b6000	disabled	blocked	/soc@0/i2c@78b6000	disabled	blocked	/soc@0/i2c@78b6000	qcom,i2c-qup-v2.2.1	0x78b6000 0x600			
+/soc@0/i2c@78b7000	disabled	blocked	/soc@0/i2c@78b7000	disabled	blocked	/soc@0/i2c@78b7000	qcom,i2c-qup-v2.2.1	0x78b7000 0x600			
+/soc@0/i2c@78b8000	disabled	blocked	/soc@0/i2c@78b8000	disabled	blocked	/soc@0/i2c@78b8000	qcom,i2c-qup-v2.2.1	0x78b8000 0x600			
+/soc@0/i2c@78b9000	disabled	blocked	/soc@0/i2c@78b9000	disabled	blocked	/soc@0/i2c@78b9000	qcom,i2c-qup-v2.2.1	0x78b9000 0x600			
+/soc@0/interrupt-controller@b000000	-	available		-	available		qcom,msm-qgic2	0xb000000 0x1000 0xb002000 0x2000 0xb001000 0x1000 0xb004000 0x2000			
+/soc@0/interrupt-controller@b000000/v2m@0	-	available		-	available		arm,gic-v2m-frame	0x0 0xffd			
+/soc@0/interrupt-controller@b000000/v2m@1000	-	available		-	available		arm,gic-v2m-frame	0x1000 0xffd			
+/soc@0/interrupt-controller@b000000/v2m@2000	-	available		-	available		arm,gic-v2m-frame	0x2000 0xffd			
+/soc@0/mailbox@b111000	-	available		-	available		qcom,ipq9574-apcs-apps-global|qcom,ipq6018-apcs-apps-global	0xb111000 0x1000			
+/soc@0/mdio@90000	disabled	blocked	/soc@0/mdio@90000	okay	available		qcom,ipq9574-mdio|qcom,ipq4019-mdio	0x90000 0x64			status
+/soc@0/mdio@90000/ethernet-phy@3	absent	absent		-	available		ethernet-phy-ieee802.3-c45	0x3			compatible,phandle,reg
+/soc@0/mmc@7804000	disabled	blocked	/soc@0/mmc@7804000	disabled	blocked	/soc@0/mmc@7804000	qcom,ipq9574-sdhci|qcom,sdhci-msm-v5	0x7804000 0x1000 0x7805000 0x1000 0x7808000 0x2000			
+/soc@0/pcie@10000000	disabled	blocked	/soc@0/pcie@10000000	disabled	blocked	/soc@0/pcie@10000000	qcom,pcie-ipq9574	0x10000000 0xf1d 0x10000f20 0xa8 0x10001000 0x1000 0xf8000 0x4000 0x10100000 0x1000 0xfe000 0x1000			
+/soc@0/pcie@18000000	disabled	blocked	/soc@0/pcie@18000000	disabled	blocked	/soc@0/pcie@18000000	qcom,pcie-ipq9574	0x18000000 0xf1d 0x18000f20 0xa8 0x18001000 0x1000 0xf0000 0x4000 0x18100000 0x1000 0xf6000 0x1000			
+/soc@0/pcie@20000000	disabled	blocked	/soc@0/pcie@20000000	disabled	blocked	/soc@0/pcie@20000000	qcom,pcie-ipq9574	0x20000000 0xf1d 0x20000f20 0xa8 0x20001000 0x1000 0x88000 0x4000 0x20100000 0x1000 0x8e000 0x1000			
+/soc@0/pcie@28000000	disabled	blocked	/soc@0/pcie@28000000	disabled	blocked	/soc@0/pcie@28000000	qcom,pcie-ipq9574	0x28000000 0xf1d 0x28000f20 0xa8 0x28001000 0x1000 0x80000 0x4000 0x28100000 0x1000 0x86000 0x1000			
+/soc@0/phy@84000	disabled	blocked	/soc@0/phy@84000	disabled	blocked	/soc@0/phy@84000	qcom,ipq9574-qmp-gen3x1-pcie-phy	0x84000 0x1000			
+/soc@0/phy@8c000	disabled	blocked	/soc@0/phy@8c000	disabled	blocked	/soc@0/phy@8c000	qcom,ipq9574-qmp-gen3x2-pcie-phy	0x8c000 0x2000			
+/soc@0/phy@f4000	disabled	blocked	/soc@0/phy@f4000	disabled	blocked	/soc@0/phy@f4000	qcom,ipq9574-qmp-gen3x2-pcie-phy	0xf4000 0x2000			
+/soc@0/phy@fc000	disabled	blocked	/soc@0/phy@fc000	disabled	blocked	/soc@0/phy@fc000	qcom,ipq9574-qmp-gen3x1-pcie-phy	0xfc000 0x1000			
+/soc@0/pinctrl@1000000	-	available		-	available		qcom,ipq9574-tlmm	0x1000000 0x300000			
+/soc@0/pinctrl@1000000/mdio-pins	-	available		-	available						
+/soc@0/pinctrl@1000000/mdio-pins/mdc-state	-	available		-	available						
+/soc@0/pinctrl@1000000/mdio-pins/mdio-state	-	available		-	available						
+/soc@0/pinctrl@1000000/uart2-state	-	available		-	available						
+/soc@0/pwm@1941010	disabled	blocked	/soc@0/pwm@1941010	disabled	blocked	/soc@0/pwm@1941010	qcom,ipq9574-pwm|qcom,ipq6018-pwm	0x1941010 0x20			
+/soc@0/remoteproc@cd00000	disabled	blocked	/soc@0/remoteproc@cd00000	disabled	blocked	/soc@0/remoteproc@cd00000	qcom,ipq9574-wcss-sec-pil	0xcd00000 0x10000			
+/soc@0/remoteproc@cd00000/glink-edge	-	blocked	/soc@0/remoteproc@cd00000	-	blocked	/soc@0/remoteproc@cd00000					
+/soc@0/rng@e3000	-	available		-	available		qcom,ipq9574-trng|qcom,trng	0xe3000 0x1000			
+/soc@0/serial@78af000	disabled	blocked	/soc@0/serial@78af000	disabled	blocked	/soc@0/serial@78af000	qcom,msm-uartdm-v1.4|qcom,msm-uartdm	0x78af000 0x200			
+/soc@0/serial@78b0000	disabled	blocked	/soc@0/serial@78b0000	disabled	blocked	/soc@0/serial@78b0000	qcom,msm-uartdm-v1.4|qcom,msm-uartdm	0x78b0000 0x200			
+/soc@0/serial@78b1000	disabled	blocked	/soc@0/serial@78b1000	disabled	blocked	/soc@0/serial@78b1000	qcom,msm-uartdm-v1.4|qcom,msm-uartdm	0x78b1000 0x200			
+/soc@0/serial@78b2000	disabled	blocked	/soc@0/serial@78b2000	disabled	blocked	/soc@0/serial@78b2000	qcom,msm-uartdm-v1.4|qcom,msm-uartdm	0x78b2000 0x200			
+/soc@0/serial@78b3000	disabled	blocked	/soc@0/serial@78b3000	disabled	blocked	/soc@0/serial@78b3000	qcom,msm-uartdm-v1.4|qcom,msm-uartdm	0x78b3000 0x200			
+/soc@0/serial@78b4000	disabled	blocked	/soc@0/serial@78b4000	disabled	blocked	/soc@0/serial@78b4000	qcom,msm-uartdm-v1.4|qcom,msm-uartdm	0x78b4000 0x200			
+/soc@0/spi@78b5000	disabled	blocked	/soc@0/spi@78b5000	disabled	blocked	/soc@0/spi@78b5000	qcom,spi-qup-v2.2.1	0x78b5000 0x600			
+/soc@0/spi@78b6000	disabled	blocked	/soc@0/spi@78b6000	disabled	blocked	/soc@0/spi@78b6000	qcom,spi-qup-v2.2.1	0x78b6000 0x600			
+/soc@0/spi@78b7000	disabled	blocked	/soc@0/spi@78b7000	disabled	blocked	/soc@0/spi@78b7000	qcom,spi-qup-v2.2.1	0x78b7000 0x600			
+/soc@0/spi@78b8000	disabled	blocked	/soc@0/spi@78b8000	disabled	blocked	/soc@0/spi@78b8000	qcom,spi-qup-v2.2.1	0x78b8000 0x600			
+/soc@0/spi@78b9000	disabled	blocked	/soc@0/spi@78b9000	disabled	blocked	/soc@0/spi@78b9000	qcom,spi-qup-v2.2.1	0x78b9000 0x600			
+/soc@0/spi@79b0000	disabled	blocked	/soc@0/spi@79b0000	disabled	blocked	/soc@0/spi@79b0000	qcom,ipq9574-snand	0x79b0000 0x10000			
+/soc@0/sram@60000	-	available		-	available		qcom,rpm-msg-ram	0x60000 0x6000			
+/soc@0/syscon@1937000	-	available		-	available		qcom,tcsr-ipq9574|syscon	0x1937000 0x21000			
+/soc@0/thermal-sensor@4a9000	-	available		-	available		qcom,ipq9574-tsens|qcom,ipq8074-tsens	0x4a9000 0x1000 0x4a8000 0x1000			phandle
+/soc@0/timer@b120000	-	available		-	available		arm,armv7-timer-mem	0xb120000 0x1000			
+/soc@0/timer@b120000/frame@b120000	-	available		-	available			0xb121000 0x1000 0xb122000 0x1000			
+/soc@0/timer@b120000/frame@b123000	disabled	blocked	/soc@0/timer@b120000/frame@b123000	disabled	blocked	/soc@0/timer@b120000/frame@b123000		0xb123000 0x1000			
+/soc@0/timer@b120000/frame@b124000	disabled	blocked	/soc@0/timer@b120000/frame@b124000	disabled	blocked	/soc@0/timer@b120000/frame@b124000		0xb124000 0x1000			
+/soc@0/timer@b120000/frame@b125000	disabled	blocked	/soc@0/timer@b120000/frame@b125000	disabled	blocked	/soc@0/timer@b120000/frame@b125000		0xb125000 0x1000			
+/soc@0/timer@b120000/frame@b126000	disabled	blocked	/soc@0/timer@b120000/frame@b126000	disabled	blocked	/soc@0/timer@b120000/frame@b126000		0xb126000 0x1000			
+/soc@0/timer@b120000/frame@b127000	disabled	blocked	/soc@0/timer@b120000/frame@b127000	disabled	blocked	/soc@0/timer@b120000/frame@b127000		0xb127000 0x1000			
+/soc@0/timer@b120000/frame@b128000	disabled	blocked	/soc@0/timer@b120000/frame@b128000	disabled	blocked	/soc@0/timer@b120000/frame@b128000		0xb128000 0x1000			
+/soc@0/usb-phy@7b000	disabled	blocked	/soc@0/usb-phy@7b000	disabled	blocked	/soc@0/usb-phy@7b000	qcom,ipq9574-qusb2-phy	0x7b000 0x180			
+/soc@0/usb-phy@7d000	disabled	blocked	/soc@0/usb-phy@7d000	disabled	blocked	/soc@0/usb-phy@7d000	qcom,ipq9574-qmp-usb3-phy	0x7d000 0xa00			
+/soc@0/usb@8af8800	disabled	blocked	/soc@0/usb@8af8800	disabled	blocked	/soc@0/usb@8af8800	qcom,ipq9574-dwc3|qcom,dwc3	0x8af8800 0x400			
+/soc@0/usb@8af8800/usb@8a00000	-	blocked	/soc@0/usb@8af8800	-	blocked	/soc@0/usb@8af8800	snps,dwc3	0x8a00000 0xcd00			
+/soc@0/watchdog@b017000	-	available		-	available		qcom,apss-wdt-ipq9574|qcom,kpss-wdt	0xb017000 0x1000			
+/soc@0/wifi@c000000	disabled	blocked	/soc@0/wifi@c000000	disabled	blocked	/soc@0/wifi@c000000	qcom,ipq9574-wifi	0xc000000 0x1000000			
+/thermal-zones	-	available		-	available						
+/thermal-zones/cpu0-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/cpu0-thermal/cooling-maps	-	available		-	available						
+/thermal-zones/cpu0-thermal/cooling-maps/map0	-	available		-	available						cooling-device,trip
+/thermal-zones/cpu0-thermal/trips	-	available		-	available						
+/thermal-zones/cpu0-thermal/trips/cpu-critical	-	available		-	available						
+/thermal-zones/cpu0-thermal/trips/cpu-passive	-	available		-	available						phandle
+/thermal-zones/cpu1-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/cpu1-thermal/cooling-maps	-	available		-	available						
+/thermal-zones/cpu1-thermal/cooling-maps/map0	-	available		-	available						cooling-device,trip
+/thermal-zones/cpu1-thermal/trips	-	available		-	available						
+/thermal-zones/cpu1-thermal/trips/cpu-critical	-	available		-	available						
+/thermal-zones/cpu1-thermal/trips/cpu-passive	-	available		-	available						phandle
+/thermal-zones/cpu2-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/cpu2-thermal/cooling-maps	-	available		-	available						
+/thermal-zones/cpu2-thermal/cooling-maps/map0	-	available		-	available						cooling-device,trip
+/thermal-zones/cpu2-thermal/trips	-	available		-	available						
+/thermal-zones/cpu2-thermal/trips/cpu-critical	-	available		-	available						
+/thermal-zones/cpu2-thermal/trips/cpu-passive	-	available		-	available						phandle
+/thermal-zones/cpu3-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/cpu3-thermal/cooling-maps	-	available		-	available						
+/thermal-zones/cpu3-thermal/cooling-maps/map0	-	available		-	available						cooling-device,trip
+/thermal-zones/cpu3-thermal/trips	-	available		-	available						
+/thermal-zones/cpu3-thermal/trips/cpu-critical	-	available		-	available						
+/thermal-zones/cpu3-thermal/trips/cpu-passive	-	available		-	available						phandle
+/thermal-zones/cpuss0-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/cpuss0-thermal/trips	-	available		-	available						
+/thermal-zones/cpuss0-thermal/trips/cpu-critical	-	available		-	available						
+/thermal-zones/cpuss1-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/cpuss1-thermal/trips	-	available		-	available						
+/thermal-zones/cpuss1-thermal/trips/cpu-critical	-	available		-	available						
+/thermal-zones/nss-top-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/nss-top-thermal/trips	-	available		-	available						
+/thermal-zones/nss-top-thermal/trips/nss-top-critical	-	available		-	available						
+/thermal-zones/top-glue-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/top-glue-thermal/trips	-	available		-	available						
+/thermal-zones/top-glue-thermal/trips/top_glue-critical	-	available		-	available						
+/thermal-zones/ubi-0-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/ubi-0-thermal/trips	-	available		-	available						
+/thermal-zones/ubi-0-thermal/trips/ubi_0-critical	-	available		-	available						
+/thermal-zones/ubi-1-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/ubi-1-thermal/trips	-	available		-	available						
+/thermal-zones/ubi-1-thermal/trips/ubi_1-critical	-	available		-	available						
+/thermal-zones/ubi-2-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/ubi-2-thermal/trips	-	available		-	available						
+/thermal-zones/ubi-2-thermal/trips/ubi_2-critical	-	available		-	available						
+/thermal-zones/ubi-3-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/ubi-3-thermal/trips	-	available		-	available						
+/thermal-zones/ubi-3-thermal/trips/ubi_3-critical	-	available		-	available						
+/thermal-zones/wcss-phyb-thermal	-	available		-	available						thermal-sensors
+/thermal-zones/wcss-phyb-thermal/trips	-	available		-	available						
+/thermal-zones/wcss-phyb-thermal/trips/wcss_phyb-critical	-	available		-	available						
+/timer	-	available		-	available		arm,armv8-timer				

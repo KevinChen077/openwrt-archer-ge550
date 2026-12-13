@@ -1,0 +1,4 @@
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:620.27-634.5: Warning (unique_unit_address): /soc@0/i2c@78b6000: duplicate unit-address (also used in node /soc@0/spi@78b6000)
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:650.27-664.5: Warning (unique_unit_address): /soc@0/i2c@78b7000: duplicate unit-address (also used in node /soc@0/spi@78b7000)
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:680.27-694.5: Warning (unique_unit_address): /soc@0/i2c@78b8000: duplicate unit-address (also used in node /soc@0/spi@78b8000)
+linux-6.18.67/arch/arm64/boot/dts/qcom/ipq9574.dtsi:711.27-725.5: Warning (unique_unit_address): /soc@0/i2c@78b9000: duplicate unit-address (also used in node /soc@0/spi@78b9000)

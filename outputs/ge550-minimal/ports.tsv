@@ -1,0 +1,7 @@
+實體候選_未實機驗證	alias	dp	PPE_ID	MDIO	DTS位址_十進位	U-Boot型別	推定SoC_PCS	建議介面_推定	來源代號見README
+5G LAN4 候選，初始化位址有異	ethernet0	dp1	5	mdio@90000	2	RTL8251B	pcs1_ch0	usxgmii	K25–30,187–258,491–565 / B40–78 / O0349:79–198
+5G WAN 候選	ethernet1	dp2	6	mdio@90000	3	RTL8251B	pcs2_ch0	usxgmii	K25–30,187–258,491–565 / B40–78 / O0349:79–198
+2.5G LAN1–3 或未外接，未知	ethernet2	dp3	1	mdio@90000	8	QCA8084	pcs0_ch0	10g-qxgmii	K25–30,187–258,491–565 / B40–78 / O0349:79–198
+2.5G LAN1–3 或未外接，未知	ethernet3	dp4	2	mdio@90000	9	QCA8084	pcs0_ch1	10g-qxgmii	K25–30,187–258,491–565 / B40–78 / O0349:79–198
+2.5G LAN1–3 或未外接，未知	ethernet4	dp5	3	mdio@90000	10	QCA8084	pcs0_ch2	10g-qxgmii	K25–30,187–258,491–565 / B40–78 / O0349:79–198
+2.5G LAN1–3 或未外接，未知	ethernet5	dp6	4	mdio@90000	11	QCA8084	pcs0_ch3	10g-qxgmii	K25–30,187–258,491–565 / B40–78 / O0349:79–198
