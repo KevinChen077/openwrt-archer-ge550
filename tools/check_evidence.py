@@ -24,7 +24,37 @@ def rows(path):
     return data
 
 
+def check_releases():
+    files = rows(ROOT / "evidence/ui-130.tsv")
+    sizes = {f["file"]: int(f["bytes"]) for f in files}
+    check(len(files) == len(sizes) == 20, "Expected 20 archived JS files")
+    check(all(re.fullmatch("[a-f0-9]{64}", f["sha256"]) for f in files), "JS hashes")
+    delta = rows(BOARD / "api-diff.tsv")
+    check([r["reference_line"] for r in delta] ==
+          [str(i) for i in range(4, 215)] + ["-"] * 16, "Reference coverage")
+    check(Counter((r["class"], r["comparison"]) for r in delta) == {
+        ("form", "literal"): 56, ("fragment", "literal"): 1,
+        ("form", "unseen"): 149, ("fragment", "incomparable"): 5,
+        ("form", "sample_only"): 14, ("form", "relative_only"): 2,
+    }, "UI evidence counts")
+    for r in delta:
+        if r["first_labeled_file"] != "-":
+            check(0 <= int(r["char_offset"]) < sizes[r["first_labeled_file"]], "UI offset")
+    firmware = rows(ROOT / "evidence/us-firmware-UNTESTED.tsv")
+    check([(r["version"], r["build"], r["rel"]) for r in firmware] == [
+        ("1.0.4", "20240920", "33993"), ("1.1.2", "20250828", "57093"),
+        ("1.3.0", "20260331", "26942")], "US release set")
+    for f in firmware:
+        check(f["bytes"] == f["be32"] and f["cloud_offset"] == "20", "BIN envelope")
+        for key in ("sha256_bin", "sha256_zip"):
+            check(re.fullmatch("[a-f0-9]{64}", f[key]), "Release hash")
+        for marker in ("squashfs", "ubi", "fit_or_fdt", "elf", "uimage", "xz",
+                       "dropbear_ascii_ci", "port_ascii"):
+            check(f[marker] == "0", "Revisit firmware observations")
+
+
 def validate():
+    check_releases()
     nodes = rows(BOARD / "nodes.tsv")
     check(len(nodes) == len({n["path"] for n in nodes}) == 176, "Node count")
     check(Counter(n["p6_effective"] for n in nodes) == {"available": 129, "blocked": 47},
