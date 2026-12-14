@@ -1,0 +1,104 @@
+[p6 UNTESTED]
+01 / (tplink,archer-ge550-v1): compatible: 'oneOf' conditional failed, one must be fixed:
+02 ref-48mhz-clk (fixed-factor-clock): 'clock-div' is a required property
+03 ref-48mhz-clk (fixed-factor-clock): 'clock-mult' is a required property
+04 xo-clk (fixed-clock): 'clock-frequency' is a required property
+05 pinctrl@1000000 (qcom,ipq9574-tlmm): Unevaluated properties are not allowed ('mdio-pins' was unexpected)
+06 usb@8af8800 (qcom,ipq9574-dwc3): interrupt-names: ['pwr_event'] is too short
+07 usb@8af8800 (qcom,ipq9574-dwc3): interrupts-extended: [[1, 0, 134, 4]] is too short
+08 clock-controller@39b00000 (qcom,ipq9574-nsscc): clock-names: ['xo', 'nss_1200', 'ppe_353', 'gpll0_out', 'uniphy0_rx', 'uniphy0_tx', 'uniphy1_rx', 'uniphy1_tx', 'uniphy2_rx', 'uniphy2_tx', 'bus', 'nssnoc', 'snoc', 'snoc_1'] is too long
+09 clock-controller@39b00000 (qcom,ipq9574-nsscc): clocks: [[17], [14, 4], [14, 5], [12, 214], [32, 0], [32, 1], [33, 0], [33, 1], [34, 0], [34, 1], [12, 107], [12, 106], [12, 122], [12, 123]] is too long
+10 clock-controller@39b00000 (qcom,ipq9574-nsscc): Unevaluated properties are not allowed ('interconnects' was unexpected)
+11 ethernet@3a000000 (qcom,ipq9574-ppe): $nodename:0: 'ethernet@3a000000' does not match '^(ethernet-)?switch(@.*)?$'
+12 ethernet@3a000000 (qcom,ipq9574-ppe): ethernet-dma: 'reset-names' does not match any of the regexes: '^pinctrl-[0-9]+$'
+13 ethernet@3a000000 (qcom,ipq9574-ppe): Unevaluated properties are not allowed ('#address-cells', '#size-cells', 'ranges' were unexpected)
+14 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+15 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): resets: [[12, 135], [12, 133], [35, 109]] is too long
+16 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): 'reset-names', 'uniphy-ch@0' do not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+17 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): resets: [[12, 138], [12, 136], [35, 110]] is too long
+18 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+19 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): resets: [[12, 141], [12, 139], [35, 111]] is too long
+[rdp UNTESTED]
+01 pinctrl@1000000 (qcom,ipq9574-tlmm): Unevaluated properties are not allowed ('mdio-pins' was unexpected)
+02 partition@530000 (u-boot,env): 'label' does not match any of the regexes: '^pinctrl-[0-9]+$'
+03 usb@8af8800 (qcom,ipq9574-dwc3): interrupt-names: ['pwr_event'] is too short
+04 usb@8af8800 (qcom,ipq9574-dwc3): interrupts-extended: [[1, 0, 134, 4]] is too short
+05 clock-controller@39b00000 (qcom,ipq9574-nsscc): clock-names: ['xo', 'nss_1200', 'ppe_353', 'gpll0_out', 'uniphy0_rx', 'uniphy0_tx', 'uniphy1_rx', 'uniphy1_tx', 'uniphy2_rx', 'uniphy2_tx', 'bus', 'nssnoc', 'snoc', 'snoc_1'] is too long
+06 clock-controller@39b00000 (qcom,ipq9574-nsscc): clocks: [[18], [16, 4], [16, 5], [12, 214], [43, 0], [43, 1], [44, 0], [44, 1], [45, 0], [45, 1], [12, 107], [12, 106], [12, 122], [12, 123]] is too long
+07 clock-controller@39b00000 (qcom,ipq9574-nsscc): Unevaluated properties are not allowed ('interconnects' was unexpected)
+08 ethernet@3a000000 (qcom,ipq9574-ppe): $nodename:0: 'ethernet@3a000000' does not match '^(ethernet-)?switch(@.*)?$'
+09 ethernet@3a000000 (qcom,ipq9574-ppe): ethernet-dma: 'reset-names' does not match any of the regexes: '^pinctrl-[0-9]+$'
+10 ethernet@3a000000 (qcom,ipq9574-ppe): Unevaluated properties are not allowed ('#address-cells', '#size-cells', 'ranges' were unexpected)
+11 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+12 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): resets: [[12, 135], [12, 133], [46, 109]] is too long
+13 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): 'reset-names', 'uniphy-ch@0' do not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+14 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): resets: [[12, 138], [12, 136], [46, 110]] is too long
+15 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+16 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): resets: [[12, 141], [12, 139], [46, 111]] is too long
+[askey UNTESTED]
+01 / (askey,sbe1v1k): compatible: 'oneOf' conditional failed, one must be fixed:
+02 pinctrl@1000000 (qcom,ipq9574-tlmm): Unevaluated properties are not allowed ('fan-tach-pins', 'mdio-pins', 'pwm-pins', 'qca8075_reset_hog' were unexpected)
+03 qca8075_reset_hog: $nodename:0: 'qca8075_reset_hog' does not match '-hog(-[0-9]+)?$'
+04 card@0 (mmc-card): 'block' does not match any of the regexes: '^partitions(-boot[12]|-gp[14])?$', '^pinctrl-[0-9]+$'
+05 block-partition-art: partname: b'0:ART\x00' is not of type 'object', 'integer', 'array', 'boolean', 'null'
+06 usb@8af8800 (qcom,ipq9574-dwc3): interrupt-names: ['pwr_event'] is too short
+07 usb@8af8800 (qcom,ipq9574-dwc3): interrupts-extended: [[1, 0, 134, 4]] is too short
+08 wifi@0 (pci17cb,1109): 'nvmem-cell-names', 'nvmem-cells' do not match any of the regexes: '^pinctrl-[0-9]+$'
+09 pcie@18000000 (qcom,pcie-ipq9574): pcie@0,0:reg:0:2: 0 was expected
+10 pcie@18000000 (qcom,pcie-ipq9574): Unevaluated properties are not allowed ('#address-cells', '#interrupt-cells', '#size-cells', 'bus-range', 'device_type', 'interrupt-map', 'interrupt-map-mask', 'linux,pci-domain', 'num-lanes', 'pcie@0,0', 'ranges' were unexpected)
+11 pcie@18000000 (qcom,pcie-ipq9574): pcie@0,0:reg:0:2: 0 was expected
+12 wifi@0 (pci17cb,1109): 'nvmem-cell-names', 'nvmem-cells' do not match any of the regexes: '^pinctrl-[0-9]+$'
+13 pcie@20000000 (qcom,pcie-ipq9574): pcie@0:reg:0:2: 0 was expected
+14 pcie@20000000 (qcom,pcie-ipq9574): Unevaluated properties are not allowed ('#address-cells', '#interrupt-cells', '#size-cells', 'bus-range', 'device_type', 'interrupt-map', 'interrupt-map-mask', 'linux,pci-domain', 'num-lanes', 'pcie@0', 'ranges' were unexpected)
+15 pcie@20000000 (qcom,pcie-ipq9574): pcie@0:reg:0:2: 0 was expected
+16 wifi@0 (pci17cb,1109): 'nvmem-cell-names', 'nvmem-cells' do not match any of the regexes: '^pinctrl-[0-9]+$'
+17 clock-controller@39b00000 (qcom,ipq9574-nsscc): clock-names: ['xo', 'nss_1200', 'ppe_353', 'gpll0_out', 'uniphy0_rx', 'uniphy0_tx', 'uniphy1_rx', 'uniphy1_tx', 'uniphy2_rx', 'uniphy2_tx', 'bus', 'nssnoc', 'snoc', 'snoc_1'] is too long
+18 clock-controller@39b00000 (qcom,ipq9574-nsscc): clocks: [[17], [15, 4], [15, 5], [12, 214], [47, 0], [47, 1], [48, 0], [48, 1], [49, 0], [49, 1], [12, 107], [12, 106], [12, 122], [12, 123]] is too long
+19 clock-controller@39b00000 (qcom,ipq9574-nsscc): Unevaluated properties are not allowed ('interconnects' was unexpected)
+20 ethernet@3a000000 (qcom,ipq9574-ppe): $nodename:0: 'ethernet@3a000000' does not match '^(ethernet-)?switch(@.*)?$'
+21 ethernet@3a000000 (qcom,ipq9574-ppe): ethernet-dma: 'reset-names' does not match any of the regexes: '^pinctrl-[0-9]+$'
+22 ethernet@3a000000 (qcom,ipq9574-ppe): Unevaluated properties are not allowed ('#address-cells', '#size-cells', 'ranges' were unexpected)
+23 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+24 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): resets: [[12, 135], [12, 133], [50, 109]] is too long
+25 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): 'reset-names', 'uniphy-ch@0' do not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+26 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): resets: [[12, 138], [12, 136], [50, 110]] is too long
+27 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+28 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): resets: [[12, 141], [12, 139], [50, 111]] is too long
+29 thermal-zones: top-glue-thermal:cooling-maps: 'cpu-active-high', 'cpu-active-low', 'cpu-active-med', 'cpu-active-silent' do not match any of the regexes: '^map[-a-zA-Z0-9]*$', '^pinctrl-[0-9]+$'
+30 gpio-keys (gpio-keys): 'reset' does not match any of the regexes: '^(button|event|key|switch|(button|event|key|switch)-[a-z0-9-]+|[a-z0-9-]+-(button|event|key|switch))$', '^pinctrl-[0-9]+$'
+31 leds (pwm-leds): 'led-blue', 'led-green', 'led-red' do not match any of the regexes: '^led(-[0-9a-f]+)?$', '^pinctrl-[0-9]+$'
+[v2 UNTESTED]
+01 / (tplink,archer-ge550-v1): compatible: 'oneOf' conditional failed, one must be fixed:
+02 ref-48mhz-clk (fixed-factor-clock): 'clock-div' is a required property
+03 ref-48mhz-clk (fixed-factor-clock): 'clock-mult' is a required property
+04 xo-clk (fixed-clock): 'clock-frequency' is a required property
+05 usb@8af8800 (qcom,ipq9574-dwc3): interrupt-names: ['pwr_event'] is too short
+06 usb@8af8800 (qcom,ipq9574-dwc3): interrupts-extended: [[1, 0, 134, 4]] is too short
+07 clock-controller@39b00000 (qcom,ipq9574-nsscc): clock-names: ['xo', 'nss_1200', 'ppe_353', 'gpll0_out', 'uniphy0_rx', 'uniphy0_tx', 'uniphy1_rx', 'uniphy1_tx', 'uniphy2_rx', 'uniphy2_tx', 'bus', 'nssnoc', 'snoc', 'snoc_1'] is too long
+08 clock-controller@39b00000 (qcom,ipq9574-nsscc): clocks: [[17], [14, 4], [14, 5], [12, 214], [32, 0], [32, 1], [33, 0], [33, 1], [34, 0], [34, 1], [12, 107], [12, 106], [12, 122], [12, 123]] is too long
+09 clock-controller@39b00000 (qcom,ipq9574-nsscc): Unevaluated properties are not allowed ('interconnects' was unexpected)
+10 ethernet-switch@3a000000 (qcom,ipq9574-ppe): Unevaluated properties are not allowed ('#address-cells', '#size-cells', 'ranges' were unexpected)
+11 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+12 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): resets: [[12, 135], [12, 133], [35, 109]] is too long
+13 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+14 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): resets: [[12, 138], [12, 136], [35, 110]] is too long
+15 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+16 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): resets: [[12, 141], [12, 139], [35, 111]] is too long
+[negative UNTESTED]
+01 / (tplink,archer-ge550-v1): compatible: 'oneOf' conditional failed, one must be fixed:
+02 ref-48mhz-clk (fixed-factor-clock): 'clock-div' is a required property
+03 ref-48mhz-clk (fixed-factor-clock): 'clock-mult' is a required property
+04 xo-clk (fixed-clock): 'clock-frequency' is a required property
+05 usb@8af8800 (qcom,ipq9574-dwc3): interrupt-names: ['pwr_event'] is too short
+06 usb@8af8800 (qcom,ipq9574-dwc3): interrupts-extended: [[1, 0, 134, 4]] is too short
+07 clock-controller@39b00000 (qcom,ipq9574-nsscc): clock-names: ['xo', 'nss_1200', 'ppe_353', 'gpll0_out', 'uniphy0_rx', 'uniphy0_tx', 'uniphy1_rx', 'uniphy1_tx', 'uniphy2_rx', 'uniphy2_tx', 'bus', 'nssnoc', 'snoc', 'snoc_1'] is too long
+08 clock-controller@39b00000 (qcom,ipq9574-nsscc): clocks: [[17], [14, 4], [14, 5], [12, 214], [32, 0], [32, 1], [33, 0], [33, 1], [34, 0], [34, 1], [12, 107], [12, 106], [12, 122], [12, 123]] is too long
+09 clock-controller@39b00000 (qcom,ipq9574-nsscc): Unevaluated properties are not allowed ('interconnects' was unexpected)
+10 ethernet-switch@3a000000 (qcom,ipq9574-ppe): ethernet-ports:ethernet-port@6: 'reset-names' is a required property
+11 ethernet-switch@3a000000 (qcom,ipq9574-ppe): Unevaluated properties are not allowed ('#address-cells', '#size-cells', 'ranges' were unexpected)
+12 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+13 ethernet-pcs@7a00000 (qcom,ipq9574-pcs): resets: [[12, 135], [12, 133], [35, 109]] is too long
+14 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+15 ethernet-uniphy@7a10000 (qcom,ipq9574-pcs): resets: [[12, 138], [12, 136], [35, 110]] is too long
+16 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): 'reset-names' does not match any of the regexes: '^pcs-mii@[0-4]$', '^pinctrl-[0-9]+$'
+17 ethernet-pcs@7a20000 (qcom,ipq9574-pcs): resets: [[12, 141], [12, 139], [35, 111]] is too long

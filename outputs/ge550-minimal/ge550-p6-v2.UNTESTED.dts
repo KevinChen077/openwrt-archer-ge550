@@ -1,0 +1,43 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR BSD-3-Clause)
+/* UNTESTED. Offline binding fixture only. Never boot or deploy.
+ * tools/board_check.py stages a names-only IPQ9574 include in scratch.
+ * Keep the original P6 wiring and the archived supply fixture unchanged.
+ */
+#include "ge550-p6.UNTESTED.dts"
+#ifndef GE550_NAMING_STUDY
+#error "Use the staged IPQ9574 naming study include"
+#endif
+
+/* Keep storage, radio and the candidate console out of the P6 study.
+ * These states must agree with the pinned inherited values. */
+&qpic_bam {
+	status = "disabled";
+};
+
+&qpic_nand {
+	status = "disabled";
+};
+
+&sdhc_1 {
+	status = "disabled";
+};
+
+&q6v5_wcss {
+	status = "disabled";
+};
+
+&q6_region {
+	status = "disabled";
+};
+
+&blsp1_uart2 {
+	status = "disabled";
+};
+
+/* The pinned EDMA driver requests its only reset by index.
+ * Preserve the reset specifier and all three named P6 resets. */
+&qcom_ppe {
+	ethernet-dma {
+		/delete-property/ reset-names;
+	};
+};

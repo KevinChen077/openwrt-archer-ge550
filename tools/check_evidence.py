@@ -87,7 +87,27 @@ def validate():
                 continue
             path = (doc.parent / unquote(link.split("#")[0])).resolve()
             check(ROOT in path.parents and path.exists(), f"{doc.name} missing {link}")
-    print("PASS: archived evidence and local links. P6 still has 19 schema diagnostics. UNTESTED.")
+    runs = rows(LOG / "board-runs.tsv")
+    expected = {"p6": (4, 19), "rdp": (10, 16), "askey": (10, 31),
+                "v2": (4, 16), "negative": (4, 17)}
+    check(len(runs) == len(expected), "Board run count")
+    sections = {}
+    for line in (LOG / "board-findings.log").read_text().splitlines():
+        if line.startswith("["):
+            name = line[1:].split()[0]
+            sections[name] = []
+        else:
+            sections[name].append(line[3:])
+    check(list(sections) == [r["fixture"] for r in runs] == list(expected), "Board cases")
+    for run in runs:
+        name = run["fixture"]
+        check(re.fullmatch("[a-f0-9]{64}", run["sha256_UNTESTED_dtb"]), "Board digest")
+        check((int(run["dtc_warnings"]), int(run["diagnostics"])) == expected[name]
+              and len(sections[name]) == expected[name][1], "Board counts")
+    check(Counter(sections["negative"]) - Counter(sections["v2"]) == Counter([
+        "ethernet-switch@3a000000 (qcom,ipq9574-ppe): ethernet-ports:ethernet-port@6: "
+        "'reset-names' is a required property"]), "P6 v2 negative control")
+    print("PASS: archived evidence and links. P6 19, P6 v2 16 diagnostics. UNTESTED.")
 
 
 if __name__ == "__main__":
