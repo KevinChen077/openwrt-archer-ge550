@@ -1,0 +1,12 @@
+GE550 RAM-only metadata / UNTESTED
+PASS DEVICE_ge550_ram only, two identical OpenWrt expansions, 47 packages
+PASS init list and BusyBox defaults, no NAND_SUPPORT, EMMC_SUPPORT, mtd or ubi-utils
+PASS isolated NAND_SUPPORT control selects ubi-utils
+PASS both normal build entry points reject dry runs
+generic/backport 17 Kconfig sections
+generic/pending 38 Kconfig sections
+generic/hack 59 Kconfig sections
+qualcommbe/patches 6 Kconfig sections
+PASS ARM64 Kconfig, eight y -> n or absent MMC MTD_NAND_QCOM MTD_RAW_NAND MTD_SPI_NAND MTD_UBI QCOM_Q6V5_WCSS_SEC SPI_QPIC_SNAND USB
+PASS early MDIO/PHY and system providers built-in, PCS and PPE requested as modules
+UNTESTED configuration only. No rootfs contents, module binding or boot validated.

@@ -8,7 +8,9 @@ This independent community project investigates the Archer GE550 (US) hardware r
 
 ## Board engineering · UNTESTED
 
-The [P6 dependency trace](outputs/ge550-minimal/p6-dependencies.md) separates the first Clause 45 read from driver binding before PHY attachment. The [RAM candidate](outputs/ge550-minimal/ge550-p6-ram.UNTESTED.dts) changes only the port label to `p6`. The [unresolved OpenWrt seed](configs/ge550-p6.UNTESTED/.config) selects no device. [Offline checks](outputs/ge550-minimal/p6-preflight.md) found eight kernel configuration conflicts and a forced storage dependency. **No-Go for a full build or hardware testing.**
+The [isolated RAM-only profile](configs/ram-only.UNTESTED/README.md) now resolves **47 packages** and clears all eight earlier conflicts in an ARM64 Kconfig comparison. The [checked outputs](outputs/ge550-minimal/logs/ram-only.log) retain built-in MDIO and Realtek support. PCS and PPE resolve as modules. The passive PID 1 intentionally leaves networking down. [First C45 access and EDMA timing](outputs/ge550-minimal/ram-handoff.md) still need hardware evidence. **Paused before cross-compilation and hardware testing.**
+
+The [P6 dependency trace](outputs/ge550-minimal/p6-dependencies.md) separates the first Clause 45 read from driver binding before PHY attachment. The [RAM candidate](outputs/ge550-minimal/ge550-p6-ram.UNTESTED.dts) changes only the port label to `p6`. The historical [unresolved OpenWrt seed](configs/ge550-p6.UNTESTED/.config) selects no device. [Offline checks](outputs/ge550-minimal/p6-preflight.md) found eight kernel configuration conflicts and a forced storage dependency. **No-Go for a full build or hardware testing.**
 
 [P6 v2](outputs/ge550-minimal/ge550-p6-v2.UNTESTED.dts) reduces the schema count from **19 to 16**. [The controlled comparison](outputs/ge550-minimal/binding-v2.md) reproduces 15 original findings on both RDP433 and Askey SBE1V1K. It uses a temporary SoC include and keeps the archived P6 intact. The named port resets still pass a negative control. Hardware testing remains on hold.
 

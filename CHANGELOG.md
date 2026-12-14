@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 · RAM-only configuration · UNTESTED
+
+- Isolated one metadata-only device in disposable OpenWrt archives. Two independent runs produced identical configuration files. The [configuration lab](configs/ram-only.UNTESTED/README.md) checks all 47 selected packages, the NAND control and both build guards.
+- Cleared the eight kernel conflicts in ARM64 configuration. Preserved early providers and made the passive PID 1 independent of normal storage startup. No image or target binary was built.
+- [Traced first C45 access](outputs/ge550-minimal/ram-handoff.md) and matched vendor and Linux EDMA reset bits. Preserved existing delays. Paused for hardware evidence.
+
 ## 2026-12-15 · P6 Ethernet and RAM preparation · UNTESTED
 
 - Traced QCA8084 reset and address changes across the supplied U-Boot ELF, QSDK and OpenWrt. Separated first C45 access, Realtek driver binding and PPE attachment. Flagged the EDMA reset delay unit discrepancy.

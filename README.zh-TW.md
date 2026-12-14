@@ -8,7 +8,9 @@
 
 ## 板級移植進度 · UNTESTED
 
-[P6 初始化追蹤](outputs/ge550-minimal/p6-dependencies.md)分開檢查首次 C45 讀取，以及接上 PHY 前的驅動綁定。[RAM 候選 DTS](outputs/ge550-minimal/ge550-p6-ram.UNTESTED.dts) 只將埠名固定為 `p6`。[候選設定](configs/ge550-p6.UNTESTED/.config) 未選板型，也未經 Kconfig 展開。[離線檢查](outputs/ge550-minimal/p6-preflight.md)找到 8 個核心設定衝突及強制引入的儲存套件。**完整編譯與實機測試均為 No-Go。**
+[獨立 RAM-only 設定](outputs/ge550-minimal/ram-only.md) 已展開 **47 個套件**。Linux ARM64 設定的八項衝突均已排除。[驗證紀錄](outputs/ge550-minimal/logs/ram-only.log)確認 MDIO 與 Realtek 為內建，PCS 和 PPE 為模組。被動式 PID 1 不啟用網路。[首次 C45 讀取與 EDMA 時序](outputs/ge550-minimal/ram-handoff.md)仍需硬體證據。**工程暫停，未進行完整交叉編譯或實機測試。**
+
+[P6 初始化追蹤](outputs/ge550-minimal/p6-dependencies.md)分開檢查首次 C45 讀取，以及接上 PHY 前的驅動綁定。[RAM 候選 DTS](outputs/ge550-minimal/ge550-p6-ram.UNTESTED.dts) 只將埠名固定為 `p6`。舊版[候選設定](configs/ge550-p6.UNTESTED/.config) 未選板型，也未經 Kconfig 展開。[離線檢查](outputs/ge550-minimal/p6-preflight.md)找到 8 個核心設定衝突及強制引入的儲存套件。**完整編譯與實機測試均為 No-Go。**
 
 [P6 v2](outputs/ge550-minimal/ge550-p6-v2.UNTESTED.dts) 將 binding 診斷從 **19 項降到 16 項**。[逐項比對](outputs/ge550-minimal/binding-v2.md)確認原本有 15 項也出現在 RDP433 和 Askey SBE1V1K。修訂在暫存目錄產生專用 SoC include，原始 P6 維持不變。反例仍能抓到遺漏的埠重設名稱。實機測試維持暫停。
 

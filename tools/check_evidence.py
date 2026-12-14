@@ -82,7 +82,7 @@ def validate():
                                   for i, r in enumerate(photos, 1)), "FCC page order")
     for record in photos + rows(BOARD / "web-evidence.tsv"):
         check(re.fullmatch("[a-f0-9]{64}", record["sha256"]), "Invalid digest")
-    for doc in [*ROOT.glob("*.md"), *(ROOT / "outputs").rglob("*.md")]:
+    for doc in [*ROOT.glob("*.md"), *(ROOT / "outputs").rglob("*.md"), *(ROOT / "configs").rglob("*.md")]:
         for link in re.findall(r"\]\(([^)]+)\)", doc.read_text()):
             if link.startswith(("https://", "http://", "#")):
                 continue
@@ -94,6 +94,15 @@ def validate():
     check("BLOCK target fragment conflicts 8 " in report and
           report.count("4 dtc warnings / 16 schema findings") == 2 and
           "NO-GO toolchain, firmware, hardware." in report, "P6 preflight report")
+    lab = ROOT / "configs/ram-only.UNTESTED"
+    summary = (LOG / "ram-only.log").read_text()
+    packages = (lab / "packages.txt").read_text().splitlines()
+    check(len(set(packages)) == len(packages) == 47 and "ubi-utils" not in packages
+          and "fstools" in packages and "kmod-phy-realtek" in packages, "RAM package list")
+    check(sha256((lab / "init.sh").read_bytes()).hexdigest() in (lab / "check.py").read_text(),
+          "RAM init digest")
+    check("47 packages" in summary and "eight y -> n or absent" in summary
+          and "control selects ubi-utils" in summary, "RAM configuration record")
     runs = rows(LOG / "board-runs.tsv")
     expected = {"p6": (4, 19), "rdp": (10, 16), "askey": (10, 31),
                 "v2": (4, 16), "negative": (4, 17)}
