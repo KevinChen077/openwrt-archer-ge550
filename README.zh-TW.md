@@ -6,6 +6,12 @@
 
 這個社群專案研究 Archer GE550 (US) V1.0。第一階段希望先讓單一乙太網路埠收發封包。候選路徑是 5G WAN → PPE 6 → PCS2 → RTL8251B，MDIO 位址為 3。共享匯流排可能仍有其他裝置回應相同位址，尚未實測收發。
 
+## 板級移植進度 · UNTESTED
+
+[P6 v2](outputs/ge550-minimal/ge550-p6-v2.UNTESTED.dts) 將 binding 診斷從 **19 項降到 16 項**。[逐項比對](outputs/ge550-minimal/binding-v2.md)確認原本有 15 項也出現在 RDP433 和 Askey SBE1V1K。修訂在暫存目錄產生專用 SoC include，原始 P6 維持不變。反例仍能抓到遺漏的埠重設名稱。實機測試維持暫停。
+
+[IPQ95xx 相容性矩陣](outputs/ge550-minimal/platform-matrix.md)比較第三方開機日誌、各板 DTS 與 PHY 驅動。下一步優先釐清 QCA8084 參考時鐘、重設及改址順序。[JP1 照片與唯讀準備](outputs/ge550-minimal/jp1-review.md)保留接點位置，腳位與電平仍未知。
+
 ## 原廠管理介面與韌體差異
 
 [離線報告](outputs/ge550-minimal/api-firmware-2026-12-14.md)比對了 [211 筆參考字串](outputs/ge550-minimal/api-diff.tsv)與 20 個既有 JS 檔。57 筆吻合，另有 16 筆只見於樣本。資料不足以判定移除。[三份 US 韌體](evidence/us-firmware-UNTESTED.tsv)已核對指紋。原廠明列 1.1.2 與 1.3.0 不可降版。第三方在 1.1.2 的 SSH 觀察不能證明 1.3.0 可用主控台。救援條件、RAM 交接及 PHY 設定仍待確認。
@@ -31,7 +37,7 @@ FCC 文件涵蓋 GE550 和 GE650。送測樣品不能代表每台零售機。詳
 python3 tools/check_evidence.py
 ```
 
-腳本檢查封存統計、埠位對照、雜湊格式與本地連結。P6 曾通過 dtc 語法編譯，有 4 項警告與 **19 項 binding 診斷**。封存檢查通過仍不能證明硬體可啟動。
+腳本檢查封存統計、埠位對照、雜湊格式與本地連結。P6 曾通過 dtc 語法編譯，有 4 項警告與 **19 項 binding 診斷**。v2 仍有 4 項警告和 16 項診斷。封存檢查通過仍不能證明硬體可啟動。
 
 ## 研究導覽
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 · P6 v2 board comparison · UNTESTED
+
+- Rebuilt the original P6 byte-for-byte and checked RDP433 and Askey SBE1V1K against the same schema. Both reproduce 15 of the original 19 findings.
+- Aligned five node names in a scratch SoC include. Removed only the unused EDMA reset name and preserved its reset resource. Verified the decompiled tree delta, 16 remaining findings, four unchanged warnings and the port reset negative control.
+- Added an [IPQ95xx evidence matrix](outputs/ge550-minimal/platform-matrix.md), [19-item review](outputs/ge550-minimal/binding-v2.md) and [JP1 assessment](outputs/ge550-minimal/jp1-review.md). No board-specific clock, voltage, GPIO or memory values were imported.
+
 ## 2026-12-14 · Stock UI and US release comparison · UNTESTED
 
 - Compared the 211 pinned reference strings against 20 archived frontend modules. Separated missing coverage, partial strings, relative paths and template expansion.
