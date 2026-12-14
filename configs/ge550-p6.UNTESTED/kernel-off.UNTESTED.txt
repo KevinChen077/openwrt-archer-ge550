@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# UNTESTED. Negative requirements for a future resolved Linux .config.
+# Read by the static checker only. Never merged into a shared target.
+# CONFIG_MTD_RAW_NAND is not set
+# CONFIG_MTD_NAND_QCOM is not set
+# CONFIG_MTD_SPI_NAND is not set
+# CONFIG_SPI_QPIC_SNAND is not set
+# CONFIG_MTD_UBI is not set
+# CONFIG_MMC is not set
+# CONFIG_USB is not set
+# CONFIG_USB_DWC3 is not set
+# CONFIG_ATH11K is not set
+# CONFIG_ATH12K is not set
+# CONFIG_MAC80211 is not set
+# CONFIG_CFG80211 is not set
+# CONFIG_QCOM_Q6V5_WCSS is not set
+# CONFIG_QCOM_Q6V5_WCSS_SEC is not set

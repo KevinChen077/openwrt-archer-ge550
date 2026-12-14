@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR BSD-3-Clause)
+/* UNTESTED. Offline Initramfs planning only. Never boot or deploy.
+ * The MDIO handoff must be established before the first C45 read.
+ * No package, GPIO, voltage, RAM or clock assumptions added here.
+ */
+#include "ge550-p6-v2.UNTESTED.dts"
+
+/* EDMA uses label for alloc_netdev_mqs(). No WAN role or MAC implied. */
+&qcom_ppe {
+	ethernet-ports {
+		ethernet-port@6 {
+			label = "p6";
+		};
+	};
+};

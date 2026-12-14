@@ -1,0 +1,11 @@
+UNTESTED seed 648e0b137b25cd654451b1b1c89b3f173b96fc8a5d68acebb9a942ba9cfec89b / 27 explicit packages
+PASS no selected device among 4 / 4 negative controls rejected
+PASS pinned metadata 4adee008140ab1b145888e83b05d5200212de49b / driver mappings and BusyBox defaults
+BLOCK target fragment conflicts 8 MMC MTD_NAND_QCOM MTD_RAW_NAND MTD_SPI_NAND MTD_UBI QCOM_Q6V5_WCSS_SEC SPI_QPIC_SNAND USB
+BLOCK NAND_SUPPORT selects ubi-utils / no GE550 profile / unresolved Kconfig
+v2 UNTESTED DTB 32e7814dd1408b1e1b6bff90cc493785e51bdc657d00d61dac10222c51689129 / 4 dtc warnings / 16 schema findings
+PASS P6 -> PCS2 ch0 and C45 @3 / QPIC, MMC, USB, WCSS and four PCIe hosts disabled
+BLOCK memory length zero / address handoff Unknown
+ram UNTESTED DTB bebb6dc0e67242b818571675b449902616ceade3f2403b26f359594ae43264cb / 4 dtc warnings / 16 schema findings
+PASS decompiled delta limited to ethernet-port@6 label p6
+NO-GO toolchain, firmware, hardware. Static checks only.

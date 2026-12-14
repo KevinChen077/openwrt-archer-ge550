@@ -60,3 +60,6 @@ bin/
 *.so
 *.cpp.dts
 schema.json
+
+# Only the reviewed, unresolved P6 study seed is public.
+!/configs/ge550-p6.UNTESTED/.config
