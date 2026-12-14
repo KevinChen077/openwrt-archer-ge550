@@ -1,0 +1,90 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# UNTESTED. Only for the isolated metadata target.
+CONFIG_TARGET_qualcommbe=y
+CONFIG_TARGET_qualcommbe_ipq95xx=y
+CONFIG_TARGET_qualcommbe_ipq95xx_DEVICE_ge550_ram=y
+# CONFIG_TARGET_MULTI_PROFILE is not set
+# CONFIG_BUILDBOT is not set
+# CONFIG_PACKAGE_procd-ujail is not set
+# CONFIG_PACKAGE_urandom-seed is not set
+# Embedded RAM filesystem only
+CONFIG_TARGET_ROOTFS_INITRAMFS=y
+CONFIG_TARGET_INITRAMFS_COMPRESSION_NONE=y
+CONFIG_EXTERNAL_CPIO=""
+
+# No separate media or force option
+# CONFIG_TARGET_INITRAMFS_FORCE is not set
+# CONFIG_TARGET_ROOTFS_INITRAMFS_SEPARATE is not set
+# CONFIG_TARGET_ROOTFS_SQUASHFS is not set
+# CONFIG_TARGET_ROOTFS_EROFS is not set
+# CONFIG_TARGET_ROOTFS_EXT4FS is not set
+# CONFIG_TARGET_ROOTFS_UBIFS is not set
+# CONFIG_TARGET_ROOTFS_JFFS2 is not set
+# CONFIG_TARGET_ROOTFS_JFFS2_NAND is not set
+# CONFIG_TARGET_ROOTFS_CPIOGZ is not set
+# CONFIG_TARGET_ROOTFS_TARGZ is not set
+
+# Base system and diagnostics
+CONFIG_PACKAGE_base-files=y
+CONFIG_PACKAGE_busybox=y
+CONFIG_PACKAGE_procd=y
+CONFIG_PACKAGE_libc=y
+CONFIG_PACKAGE_libgcc=y
+CONFIG_PACKAGE_fstools=y
+CONFIG_PACKAGE_ubox=y
+CONFIG_PACKAGE_ubus=y
+CONFIG_PACKAGE_ubusd=y
+CONFIG_PACKAGE_uci=y
+CONFIG_PACKAGE_netifd=y
+CONFIG_PACKAGE_logd=y
+CONFIG_PACKAGE_urngd=y
+CONFIG_PACKAGE_jsonfilter=y
+CONFIG_PACKAGE_ucode=y
+CONFIG_PACKAGE_ucode-mod-fs=y
+CONFIG_PACKAGE_ucode-mod-digest=y
+CONFIG_PACKAGE_ethtool=y
+CONFIG_PACKAGE_ip-tiny=y
+
+# Package inclusion does not imply built-in Linux drivers
+CONFIG_PACKAGE_kmod-libphy=y
+CONFIG_PACKAGE_kmod-phylink=y
+CONFIG_PACKAGE_kmod-i2c-core=y
+CONFIG_PACKAGE_kmod-hwmon-core=y
+CONFIG_PACKAGE_kmod-phy-realtek=y
+CONFIG_PACKAGE_kmod-pcs-qcom-ipq9574=y
+CONFIG_PACKAGE_kmod-qcom-ppe=y
+
+# Exclude optional router services and clients
+# CONFIG_PACKAGE_dropbear is not set
+# CONFIG_PACKAGE_firewall4 is not set
+# CONFIG_PACKAGE_nftables is not set
+# CONFIG_PACKAGE_kmod-nft-offload is not set
+# CONFIG_PACKAGE_ppp is not set
+# CONFIG_PACKAGE_ppp-mod-pppoe is not set
+# CONFIG_PACKAGE_dnsmasq is not set
+# CONFIG_PACKAGE_odhcp6c is not set
+# CONFIG_PACKAGE_odhcpd-ipv6only is not set
+# CONFIG_PACKAGE_ustp is not set
+# CONFIG_PACKAGE_ca-bundle is not set
+# CONFIG_PACKAGE_libustream-mbedtls is not set
+# CONFIG_PACKAGE_uclient-fetch is not set
+
+# Exclude platform extras. Reject storage packages after expansion.
+# CONFIG_PACKAGE_wpad-basic-mbedtls is not set
+# CONFIG_PACKAGE_kmod-ath11k is not set
+# CONFIG_PACKAGE_kmod-ath12k is not set
+# CONFIG_PACKAGE_kmod-mac80211 is not set
+# CONFIG_PACKAGE_kmod-cfg80211 is not set
+# CONFIG_PACKAGE_kmod-usb-core is not set
+# CONFIG_PACKAGE_kmod-usb3 is not set
+# CONFIG_PACKAGE_kmod-usb-dwc3 is not set
+# CONFIG_PACKAGE_kmod-usb-dwc3-qcom is not set
+# CONFIG_PACKAGE_kmod-leds-gpio is not set
+# CONFIG_PACKAGE_kmod-gpio-button-hotplug is not set
+# CONFIG_PACKAGE_mtd is not set
+# CONFIG_PACKAGE_ubi-utils is not set
+# CONFIG_PACKAGE_uboot-envtools is not set
+# CONFIG_PACKAGE_e2fsprogs is not set
+# CONFIG_PACKAGE_kmod-fs-ext4 is not set
+# CONFIG_PACKAGE_losetup is not set
+# CONFIG_PACKAGE_block-mount is not set
