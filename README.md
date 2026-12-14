@@ -8,6 +8,8 @@ This independent community project investigates the Archer GE550 (US) hardware r
 
 ## Board engineering · UNTESTED
 
+The [P6 dependency trace](outputs/ge550-minimal/p6-dependencies.md) separates the first Clause 45 read from driver binding before PHY attachment. The [RAM candidate](outputs/ge550-minimal/ge550-p6-ram.UNTESTED.dts) changes only the port label to `p6`. The [unresolved OpenWrt seed](configs/ge550-p6.UNTESTED/.config) selects no device. [Offline checks](outputs/ge550-minimal/p6-preflight.md) found eight kernel configuration conflicts and a forced storage dependency. **No-Go for a full build or hardware testing.**
+
 [P6 v2](outputs/ge550-minimal/ge550-p6-v2.UNTESTED.dts) reduces the schema count from **19 to 16**. [The controlled comparison](outputs/ge550-minimal/binding-v2.md) reproduces 15 original findings on both RDP433 and Askey SBE1V1K. It uses a temporary SoC include and keeps the archived P6 intact. The named port resets still pass a negative control. Hardware testing remains on hold.
 
 The [IPQ95xx matrix](outputs/ge550-minimal/platform-matrix.md) compares boot logs, board trees and PHY drivers. The next priority is to establish when the QCA8084 reference clock becomes valid relative to reset and address assignment. [The JP1 review](outputs/ge550-minimal/jp1-review.md) records visible landmarks. Pin functions and logic levels are unknown.

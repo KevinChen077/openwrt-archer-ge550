@@ -8,6 +8,8 @@
 
 ## 板級移植進度 · UNTESTED
 
+[P6 初始化追蹤](outputs/ge550-minimal/p6-dependencies.md)分開檢查首次 C45 讀取，以及接上 PHY 前的驅動綁定。[RAM 候選 DTS](outputs/ge550-minimal/ge550-p6-ram.UNTESTED.dts) 只將埠名固定為 `p6`。[候選設定](configs/ge550-p6.UNTESTED/.config) 未選板型，也未經 Kconfig 展開。[離線檢查](outputs/ge550-minimal/p6-preflight.md)找到 8 個核心設定衝突及強制引入的儲存套件。**完整編譯與實機測試均為 No-Go。**
+
 [P6 v2](outputs/ge550-minimal/ge550-p6-v2.UNTESTED.dts) 將 binding 診斷從 **19 項降到 16 項**。[逐項比對](outputs/ge550-minimal/binding-v2.md)確認原本有 15 項也出現在 RDP433 和 Askey SBE1V1K。修訂在暫存目錄產生專用 SoC include，原始 P6 維持不變。反例仍能抓到遺漏的埠重設名稱。實機測試維持暫停。
 
 [IPQ95xx 相容性矩陣](outputs/ge550-minimal/platform-matrix.md)比較第三方開機日誌、各板 DTS 與 PHY 驅動。下一步優先釐清 QCA8084 參考時鐘、重設及改址順序。[JP1 照片與唯讀準備](outputs/ge550-minimal/jp1-review.md)保留接點位置，腳位與電平仍未知。

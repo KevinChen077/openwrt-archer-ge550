@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0-only
 """Check the published snapshot offline. No firmware, network or third-party modules."""
 from collections import Counter
+from hashlib import sha256
 from pathlib import Path
 from urllib.parse import unquote
 import csv
@@ -87,6 +88,12 @@ def validate():
                 continue
             path = (doc.parent / unquote(link.split("#")[0])).resolve()
             check(ROOT in path.parents and path.exists(), f"{doc.name} missing {link}")
+    seed = ROOT / "configs/ge550-p6.UNTESTED/.config"
+    report = (LOG / "p6-preflight.log").read_text()
+    check(sha256(seed.read_bytes()).hexdigest() in report, "P6 seed digest")
+    check("BLOCK target fragment conflicts 8 " in report and
+          report.count("4 dtc warnings / 16 schema findings") == 2 and
+          "NO-GO toolchain, firmware, hardware." in report, "P6 preflight report")
     runs = rows(LOG / "board-runs.tsv")
     expected = {"p6": (4, 19), "rdp": (10, 16), "askey": (10, 31),
                 "v2": (4, 16), "negative": (4, 17)}

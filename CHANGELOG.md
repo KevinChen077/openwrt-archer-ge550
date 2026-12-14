@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 · P6 Ethernet and RAM preparation · UNTESTED
+
+- Traced QCA8084 reset and address changes across the supplied U-Boot ELF, QSDK and OpenWrt. Separated first C45 access, Realtek driver binding and PPE attachment. Flagged the EDMA reset delay unit discrepancy.
+- Preserved P6 v2 and added a label-only RAM study. Reproduced its 16 diagnostics and four warnings. Checked the active port, PHY, PCS and disabled devices in the compiled tree.
+- Added a device-free [configuration seed](configs/ge550-p6.UNTESTED/.config), kernel exclusions and an [offline preflight](outputs/ge550-minimal/p6-preflight.md). Eight platform settings conflict with the intended exclusions. No toolchain or firmware build.
+
 ## 2026-12-14 · P6 v2 board comparison · UNTESTED
 
 - Rebuilt the original P6 byte-for-byte and checked RDP433 and Askey SBE1V1K against the same schema. Both reproduce 15 of the original 19 findings.
